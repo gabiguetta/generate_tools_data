@@ -1,0 +1,1914 @@
+{
+ "items": [
+  {
+   "item": "fin-compound-interest",
+   "kind": "general professional term",
+   "domain": "finance",
+   "term_ar": "الفائدة المركبة",
+   "variants_ar": [
+    "فائدة مركبة"
+   ],
+   "definition_ar": "فائدة تُحسب على أصل المبلغ وعلى الفوائد المتراكمة من الفترات السابقة، فينمو الدين أو الادخار بوتيرة متسارعة.",
+   "reference_en": {
+    "term": "compound interest",
+    "definition": "Interest calculated on both the principal and the interest accumulated in earlier periods, so a debt or saving grows at an accelerating rate."
+   },
+   "reference_he": {
+    "term": "ריבית דריבית",
+    "definition": "ריבית המחושבת גם על הקרן וגם על הריבית שנצברה בתקופות קודמות, כך שהחוב או החיסכון גדלים בקצב מואץ."
+   }
+  },
+  {
+   "item": "fin-liquidity",
+   "kind": "general professional term",
+   "domain": "finance",
+   "term_ar": "السيولة",
+   "variants_ar": [
+    "سيولة"
+   ],
+   "definition_ar": "القدرة على تحويل أصل إلى نقد بسرعة ودون خسارة كبيرة في قيمته، أو قدرة الجهة على الوفاء بالتزاماتها قصيرة الأجل.",
+   "reference_en": {
+    "term": "liquidity",
+    "definition": "How quickly an asset can be turned into cash without losing much of its value, or an organisation's ability to meet its short-term obligations."
+   },
+   "reference_he": {
+    "term": "נזילות",
+    "definition": "היכולת להמיר נכס למזומן במהירות ובלי לאבד הרבה מערכו, או היכולת של גוף לעמוד בהתחייבויותיו לטווח קצר."
+   }
+  },
+  {
+   "item": "fin-hedging",
+   "kind": "general professional term",
+   "domain": "finance",
+   "term_ar": "التحوط",
+   "variants_ar": [
+    "تحوط"
+   ],
+   "definition_ar": "إجراء مالي يهدف إلى تقليل المخاطر، مثل تقلبات سعر الصرف أو أسعار السلع، عبر اتخاذ مركز معاكس.",
+   "reference_en": {
+    "term": "hedging",
+    "definition": "A financial position taken to reduce risk, for example from changes in exchange rates or commodity prices, by holding an offsetting position."
+   },
+   "reference_he": {
+    "term": "גידור",
+    "definition": "פעולה פיננסית שנועדה לצמצם סיכון, למשל מפני שינויים בשער מטבע או במחיר סחורה, באמצעות נקיטת פוזיציה נגדית."
+   }
+  },
+  {
+   "item": "fin-balance-sheet",
+   "kind": "general professional term",
+   "domain": "finance",
+   "term_ar": "الميزانية العمومية",
+   "variants_ar": [
+    "ميزانية عمومية"
+   ],
+   "definition_ar": "بيان مالي يعرض أصول الشركة والتزاماتها وحقوق الملكية في تاريخ محدد.",
+   "reference_en": {
+    "term": "balance sheet",
+    "definition": "A financial statement showing a company's assets, liabilities and equity at a specific date."
+   },
+   "reference_he": {
+    "term": "מאזן",
+    "definition": "דוח כספי המציג את הנכסים, ההתחייבויות וההון העצמי של חברה במועד מסוים."
+   }
+  },
+  {
+   "item": "fin-dividend",
+   "kind": "general professional term",
+   "domain": "finance",
+   "term_ar": "توزيعات الأرباح",
+   "variants_ar": [
+    "أرباح موزعة"
+   ],
+   "definition_ar": "جزء من أرباح الشركة يُوزَّع على المساهمين، وعادةً ما يكون نقداً.",
+   "reference_en": {
+    "term": "dividend",
+    "definition": "A share of a company's profits paid out to its shareholders, usually in cash."
+   },
+   "reference_he": {
+    "term": "דיבידנד",
+    "definition": "חלק מרווחי החברה המחולק לבעלי המניות, בדרך כלל במזומן."
+   }
+  },
+  {
+   "item": "it-firewall",
+   "kind": "general professional term",
+   "domain": "it",
+   "term_ar": "جدار الحماية",
+   "variants_ar": [
+    "جدار حماية"
+   ],
+   "definition_ar": "مكوّن برمجي أو جهاز يرشّح حركة الشبكة وفق قواعد محددة ويمنع الوصول غير المصرح به.",
+   "reference_en": {
+    "term": "firewall",
+    "definition": "A software or hardware component that filters network traffic according to set rules and blocks unauthorised access."
+   },
+   "reference_he": {
+    "term": "חומת אש",
+    "definition": "רכיב תוכנה או חומרה המסנן תעבורת רשת לפי כללים מוגדרים וחוסם גישה לא מורשית."
+   }
+  },
+  {
+   "item": "it-encryption",
+   "kind": "general professional term",
+   "domain": "it",
+   "term_ar": "التشفير",
+   "variants_ar": [
+    "تشفير"
+   ],
+   "definition_ar": "تحويل البيانات إلى صيغة غير مقروءة بحيث لا يستطيع استعادتها إلا من يملك المفتاح المناسب.",
+   "reference_en": {
+    "term": "encryption",
+    "definition": "Converting data into an unreadable form so that only someone with the right key can recover the original."
+   },
+   "reference_he": {
+    "term": "הצפנה",
+    "definition": "המרת מידע לצורה שאינה קריאה, כך שרק מי שמחזיק במפתח המתאים יכול לשחזר את המידע המקורי."
+   }
+  },
+  {
+   "item": "it-cache",
+   "kind": "general professional term",
+   "domain": "it",
+   "term_ar": "ذاكرة التخزين المؤقت",
+   "variants_ar": [
+    "الكاش"
+   ],
+   "definition_ar": "مساحة تخزين سريعة تحفظ نسخاً من البيانات المستخدمة مؤخراً لتسريع الوصول إليها.",
+   "reference_en": {
+    "term": "cache",
+    "definition": "A fast storage area that keeps copies of recently used data to make access to it quicker."
+   },
+   "reference_he": {
+    "term": "מטמון",
+    "definition": "אזור אחסון מהיר השומר עותקים של נתונים שנעשה בהם שימוש לאחרונה, כדי לקצר את זמן הגישה אליהם."
+   }
+  },
+  {
+   "item": "it-backup",
+   "kind": "general professional term",
+   "domain": "it",
+   "term_ar": "النسخ الاحتياطي",
+   "variants_ar": [
+    "نسخة احتياطية"
+   ],
+   "definition_ar": "نسخة من البيانات تُحفظ بشكل منفصل لاستعادتها عند حدوث عطل أو حذف أو هجوم.",
+   "reference_en": {
+    "term": "backup",
+    "definition": "A copy of data stored separately so it can be restored after a failure, deletion or attack."
+   },
+   "reference_he": {
+    "term": "גיבוי",
+    "definition": "עותק של נתונים הנשמר בנפרד, כדי שניתן יהיה לשחזר אותם במקרה של תקלה, מחיקה או מתקפה."
+   }
+  },
+  {
+   "item": "legal-poa",
+   "kind": "general professional term",
+   "domain": "legal",
+   "term_ar": "التوكيل",
+   "variants_ar": [
+    "وكالة قانونية",
+    "توكيل"
+   ],
+   "definition_ar": "وثيقة قانونية يفوّض فيها شخصٌ شخصاً آخر للتصرف نيابة عنه في أمور محددة أو في جميع الأمور.",
+   "reference_en": {
+    "term": "power of attorney",
+    "definition": "A legal document in which one person authorises another to act on their behalf in specific or all matters."
+   },
+   "reference_he": {
+    "term": "ייפוי כוח",
+    "definition": "מסמך משפטי שבו אדם מסמיך אדם אחר לפעול בשמו בעניינים מסוימים או בכלל העניינים."
+   }
+  },
+  {
+   "item": "legal-nda",
+   "kind": "general professional term",
+   "domain": "legal",
+   "term_ar": "اتفاقية عدم الإفصاح",
+   "variants_ar": [
+    "اتفاقية سرية",
+    "NDA"
+   ],
+   "definition_ar": "عقد يلتزم فيه الأطراف بعدم إفشاء المعلومات السرية المقدمة لهم إلى أي طرف ثالث.",
+   "reference_en": {
+    "term": "non-disclosure agreement",
+    "definition": "A contract in which the parties agree not to disclose confidential information they receive to third parties."
+   },
+   "reference_he": {
+    "term": "הסכם סודיות",
+    "definition": "חוזה שבו הצדדים מתחייבים שלא לחשוף בפני צדדים שלישיים מידע סודי שקיבלו."
+   }
+  },
+  {
+   "item": "legal-limitation",
+   "kind": "general professional term",
+   "domain": "legal",
+   "term_ar": "التقادم",
+   "variants_ar": [
+    "مدة التقادم"
+   ],
+   "definition_ar": "المدة التي يحددها القانون والتي لا يجوز بعدها رفع دعوى أو توجيه اتهام بشأن واقعة معينة.",
+   "reference_en": {
+    "term": "statute of limitations",
+    "definition": "The period set by law after which a lawsuit or criminal charge can no longer be brought for a given event."
+   },
+   "reference_he": {
+    "term": "התיישנות",
+    "definition": "פרק הזמן הקבוע בחוק שלאחריו לא ניתן עוד להגיש תביעה או כתב אישום בגין אירוע מסוים."
+   }
+  },
+  {
+   "item": "legal-guarantee",
+   "kind": "general professional term",
+   "domain": "legal",
+   "term_ar": "الكفالة",
+   "variants_ar": [
+    "كفالة"
+   ],
+   "definition_ar": "التزام طرف ثالث بسداد دين أو الوفاء بالتزام إذا لم يقم المدين الأصلي بذلك.",
+   "reference_en": {
+    "term": "guarantee",
+    "definition": "A third party's commitment to pay a debt or fulfil an obligation if the original debtor does not."
+   },
+   "reference_he": {
+    "term": "ערבות",
+    "definition": "התחייבות של צד שלישי לפרוע חוב או למלא התחייבות אם החייב המקורי לא יעשה זאת."
+   }
+  },
+  {
+   "item": "med-blood-pressure",
+   "kind": "general professional term",
+   "domain": "medical",
+   "term_ar": "ضغط الدم",
+   "variants_ar": [
+    "ضغط دم"
+   ],
+   "definition_ar": "القوة التي يضغط بها الدم على جدران الأوعية الدموية، وتُقاس بقيمتين: الانقباضي (عند انقباض القلب) والانبساطي (عند ارتخائه).",
+   "reference_en": {
+    "term": "blood pressure",
+    "definition": "The force blood exerts on the walls of blood vessels, measured as two values: systolic (when the heart contracts) and diastolic (when it relaxes)."
+   },
+   "reference_he": {
+    "term": "לחץ דם",
+    "definition": "הכוח שהדם מפעיל על דפנות כלי הדם, הנמדד כשני ערכים: סיסטולי (בעת התכווצות הלב) ודיאסטולי (בעת הרפייתו)."
+   }
+  },
+  {
+   "item": "med-antibiotic",
+   "kind": "general professional term",
+   "domain": "medical",
+   "term_ar": "المضاد الحيوي",
+   "variants_ar": [
+    "مضاد حيوي",
+    "مضادات حيوية"
+   ],
+   "definition_ar": "دواء يقتل البكتيريا أو يوقف تكاثرها، ولا يفيد ضد الفيروسات.",
+   "reference_en": {
+    "term": "antibiotic",
+    "definition": "A medicine that kills bacteria or stops them multiplying. It does not work against viruses."
+   },
+   "reference_he": {
+    "term": "אנטיביוטיקה",
+    "definition": "תרופה המשמידה חיידקים או מעכבת את התרבותם. אינה יעילה נגד נגיפים."
+   }
+  },
+  {
+   "item": "med-inflammation",
+   "kind": "general professional term",
+   "domain": "medical",
+   "term_ar": "الالتهاب",
+   "variants_ar": [
+    "التهاب"
+   ],
+   "definition_ar": "استجابة الجهاز المناعي لإصابة أو عدوى، وتظهر غالباً على شكل احمرار وحرارة وتورم وألم.",
+   "reference_en": {
+    "term": "inflammation",
+    "definition": "The immune system's response to injury or infection, usually showing as redness, heat, swelling and pain."
+   },
+   "reference_he": {
+    "term": "דלקת",
+    "definition": "תגובה של מערכת החיסון לפגיעה או לזיהום, המתבטאת לרוב באדמומיות, חום, נפיחות וכאב."
+   }
+  },
+  {
+   "item": "med-vaccine",
+   "kind": "general professional term",
+   "domain": "medical",
+   "term_ar": "اللقاح",
+   "variants_ar": [
+    "لقاح",
+    "اللقاحات"
+   ],
+   "definition_ar": "مستحضر يحفّز الجهاز المناعي على تكوين مناعة ضد مرض معيّن دون أن يسبب المرض نفسه.",
+   "reference_en": {
+    "term": "vaccine",
+    "definition": "A preparation that prompts the immune system to build protection against a specific disease without causing the disease."
+   },
+   "reference_he": {
+    "term": "חיסון",
+    "definition": "תכשיר המעורר את מערכת החיסון לייצר הגנה מפני מחלה מסוימת, בלי לגרום למחלה עצמה."
+   }
+  },
+  {
+   "item": "hr-notice",
+   "kind": "general professional term",
+   "domain": "hr",
+   "term_ar": "فترة الإشعار",
+   "variants_ar": [
+    "الإشعار المسبق",
+    "مهلة الإشعار"
+   ],
+   "definition_ar": "المدة بين إبلاغ أحد الطرفين، العامل أو صاحب العمل، بإنهاء العمل وبين آخر يوم عمل فعلي.",
+   "reference_en": {
+    "term": "notice period",
+    "definition": "The time between either the employee or the employer giving notice of termination and the actual last working day."
+   },
+   "reference_he": {
+    "term": "תקופת הודעה מוקדמת",
+    "definition": "פרק הזמן שבין מסירת הודעה על סיום העבודה, מצד העובד או המעסיק, לבין היום האחרון בפועל."
+   }
+  },
+  {
+   "item": "hr-severance",
+   "kind": "general professional term",
+   "domain": "hr",
+   "term_ar": "مكافأة نهاية الخدمة",
+   "variants_ar": [
+    "تعويض نهاية الخدمة"
+   ],
+   "definition_ar": "مبلغ يدفعه صاحب العمل للعامل عند انتهاء الخدمة في الحالات التي يحددها القانون، ويُحسب عادةً حسب الراتب ومدة الخدمة.",
+   "reference_en": {
+    "term": "severance pay",
+    "definition": "A payment an employer makes to an employee when employment ends in circumstances set by law, usually based on salary and length of service."
+   },
+   "reference_he": {
+    "term": "פיצויי פיטורים",
+    "definition": "תשלום שמעסיק משלם לעובד בעת סיום העסקה בנסיבות שקובע החוק, בדרך כלל לפי שכר וותק."
+   }
+  },
+  {
+   "item": "hr-probation",
+   "kind": "general professional term",
+   "domain": "hr",
+   "term_ar": "فترة التجربة",
+   "variants_ar": [
+    "فترة الاختبار"
+   ],
+   "definition_ar": "الفترة الأولى من العمل التي يختبر فيها صاحب العمل والعامل مدى الملاءمة، وقد تُطبق فيها شروط إنهاء أيسر.",
+   "reference_en": {
+    "term": "probation period",
+    "definition": "The first period of a job, in which employer and employee check the fit, sometimes with easier termination terms."
+   },
+   "reference_he": {
+    "term": "תקופת ניסיון",
+    "definition": "התקופה הראשונה בעבודה, שבה המעסיק והעובד בודקים את ההתאמה ולעיתים חלים בה תנאי סיום מקלים."
+   }
+  },
+  {
+   "item": "med-endurance",
+   "kind": "general professional term",
+   "domain": "medical",
+   "term_ar": "التحمّل",
+   "variants_ar": [
+    "قوة التحمّل",
+    "القدرة على التحمّل"
+   ],
+   "definition_ar": "القدرة على الصمود والمثابرة أو احتمال أمر ما لفترة طويلة، وفي اللياقة البدنية: القدرة على مواصلة جهد متواصل.",
+   "reference_en": {
+    "term": "endurance",
+    "definition": "The ability to hold out, persevere or bear something over a long time; in physical fitness, the ability to sustain continuous effort."
+   },
+   "reference_he": {
+    "term": "סיבולת",
+    "definition": "היכולת להחזיק מעמד, להתמיד או לסבול משהו לאורך זמן – ובכושר גופני, היכולת לעמוד במאמץ רצוף."
+   }
+  },
+  {
+   "item": "eng-prototype",
+   "kind": "general professional term",
+   "domain": "engineering",
+   "term_ar": "النموذج الأولي",
+   "variants_ar": [
+    "نموذج أولي"
+   ],
+   "definition_ar": "نسخة مبكرة من منتج تُبنى لاختبار فكرة أو تصميم أو سلوك قبل الإنتاج.",
+   "reference_en": {
+    "term": "prototype",
+    "definition": "An early version of a product built to test an idea, design or behaviour before production."
+   },
+   "reference_he": {
+    "term": "אב טיפוס",
+    "definition": "גרסה מוקדמת של מוצר הנבנית כדי לבדוק רעיון, תכנון או התנהגות לפני ייצור."
+   }
+  },
+  {
+   "item": "eng-preventive-maintenance",
+   "kind": "general professional term",
+   "domain": "engineering",
+   "term_ar": "الصيانة الوقائية",
+   "variants_ar": [
+    "صيانة وقائية"
+   ],
+   "definition_ar": "أعمال صيانة مخطط لها تُنفَّذ بانتظام لمنع الأعطال بدلاً من الاستجابة لها بعد وقوعها.",
+   "reference_en": {
+    "term": "preventive maintenance",
+    "definition": "Scheduled maintenance carried out regularly to prevent failures rather than in response to them."
+   },
+   "reference_he": {
+    "term": "תחזוקה מונעת",
+    "definition": "עבודות תחזוקה מתוכננות המבוצעות באופן קבוע כדי למנוע תקלות, ולא בתגובה להן."
+   }
+  },
+  {
+   "item": "gen-ceo",
+   "kind": "general professional term",
+   "domain": "management",
+   "term_ar": "الرئيس التنفيذي",
+   "variants_ar": [
+    "المدير التنفيذي",
+    "رئيس تنفيذي"
+   ],
+   "definition_ar": "أعلى منصب في الإدارة التنفيذية للشركة، مسؤول عن إدارتها اليومية وتنفيذ سياسات مجلس الإدارة.",
+   "reference_en": {
+    "term": "chief executive officer",
+    "definition": "The most senior executive in a company, responsible for day-to-day management and carrying out the board's policies."
+   },
+   "reference_he": {
+    "term": "מנכ\"ל",
+    "definition": "בעל התפקיד הבכיר ביותר בהנהלת חברה, האחראי על ניהולה השוטף ועל ביצוע מדיניות הדירקטוריון."
+   }
+  },
+  {
+   "item": "int-green-file",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "الملف الأخضر",
+   "variants_ar": [
+    "ملف أخضر"
+   ],
+   "definition_ar": "حزمة تهيئة الموظفين الجدد، وتشمل نماذج التوظيف وتعليمات السلامة وطلب حاسوب محمول. يجب إعادتها موقّعة خلال أسبوع.",
+   "reference_en": {
+    "term": "green file",
+    "definition": "The onboarding package for new employees: hiring forms, safety instructions and the laptop request. It must be returned signed within a week."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   }
+  },
+  {
+   "item": "int-zero-point",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "نقطة الصفر",
+   "variants_ar": [
+    "نقطة صفر"
+   ],
+   "definition_ar": "الاجتماع الأسبوعي صباح كل أحد لمراجعة الحوادث التي وقعت في الأسبوع الماضي وتحديد المسؤول عن متابعة كل منها.",
+   "reference_en": {
+    "term": "point zero",
+    "definition": "The weekly meeting every Sunday morning that reviews last week's incidents and assigns an owner to follow up each one."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   }
+  },
+  {
+   "item": "int-transit-card",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "بطاقة الدخول المؤقتة",
+   "variants_ar": [
+    "بطاقة دخول مؤقتة"
+   ],
+   "definition_ar": "بطاقة دخول مؤقتة تُمنح للزوار والمقاولين لمدة أقصاها ثلاثون يوماً، ويُصدرها قسم الأمن بطلب من الموظف المضيف.",
+   "reference_en": {
+    "term": "transit card",
+    "definition": "A temporary access badge for visitors and contractors, valid for up to thirty days, issued by security at the host employee's request."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   }
+  },
+  {
+   "item": "int-tuesday-committee",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "لجنة الثلاثاء",
+   "variants_ar": [
+    "لجنة يوم الثلاثاء"
+   ],
+   "definition_ar": "اللجنة التي تجتمع كل يوم ثلاثاء للموافقة على الاستثناءات من سياسات الشراء والتوظيف، وتتطلب طلباً مكتوباً قبل يومين على الأقل.",
+   "reference_en": {
+    "term": null,
+    "definition": null
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   }
+  },
+  {
+   "item": "int-yellow-track-ar",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "المسار الأصفر",
+   "variants_ar": [
+    "مسار أصفر"
+   ],
+   "definition_ar": "مسار للمشتريات التي تتراوح قيمتها بين 5,000 و50,000 شيكل. يتطلب ثلاثة عروض أسعار، وإذا لم يُختر أرخص مورّد فيجب الحصول على موافقة \"لجنة الثلاثاء\".",
+   "reference_en": {
+    "term": "yellow track",
+    "definition": "Procurement route for purchases between 5,000 and 50,000 NIS. Three quotes; if the cheapest supplier isn't chosen, the \"Tuesday committee\" must approve."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   },
+   "chain_questions_ar": [
+    "في المسار الأصفر، من يوافق على الشراء إذا لم نختر أرخص مورّد، ومتى تجتمع هذه الجهة؟"
+   ],
+   "refs_ar_terms": [
+    "لجنة الثلاثاء"
+   ]
+  },
+  {
+   "item": "int-leak-ar",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "إجراء التعامل مع التسريب",
+   "variants_ar": [
+    "إجراء التعامل مع تسريب"
+   ],
+   "definition_ar": "إجراء التعامل مع الاشتباه في تسريب معلومات. على الموظف الذي اشتبه بحدوث تسريب أن يفصل حاسوبه عن الشبكة ويعبّئ \"النموذج 22\".",
+   "reference_en": {
+    "term": "leak procedure",
+    "definition": "Procedure for a suspected data leak. The employee disconnects the computer and fills in \"form 22\"."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   },
+   "chain_questions_ar": [
+    "وفقاً لإجراء التعامل مع التسريب، ما النموذج الذي يجب تعبئته، وكيف يمكن التواصل مع الجهة التي تستلمه؟"
+   ],
+   "refs_ar_terms": [
+    "النموذج 22"
+   ]
+  },
+  {
+   "item": "int-form-22-ar",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "النموذج 22",
+   "variants_ar": [
+    "نموذج 22",
+    "النموذج-22"
+   ],
+   "definition_ar": "نموذج الإبلاغ عن حادث يتعلق بأمن المعلومات. يجب تعبئته خلال 24 ساعة من اكتشاف الحادث وإرساله إلى \"مركز السايبر\".",
+   "reference_en": {
+    "term": "form 22",
+    "definition": "Form for reporting an information security incident, within 24 hours, sent to the \"cyber center\"."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   },
+   "chain_questions_ar": [
+    "إلى أين يُرسَل النموذج 22، وكيف يمكن الوصول إلى هذه الجهة؟"
+   ],
+   "refs_ar_terms": [
+    "مركز السايبر"
+   ]
+  },
+  {
+   "item": "int-cyber-center-ar",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "مركز السايبر",
+   "variants_ar": [
+    "مركز سايبر"
+   ],
+   "definition_ar": "الوحدة المسؤولة عن حوادث أمن المعلومات، وتعمل على مدار الساعة على الرقم الداخلي 4400.",
+   "reference_en": {
+    "term": "cyber center",
+    "definition": "The unit for information security incidents, available around the clock at extension 4400."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   }
+  },
+  {
+   "item": "int-flex-day-ar",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "يوم العمل المرن",
+   "variants_ar": [
+    "يوم عمل مرن"
+   ],
+   "definition_ar": "يوم عمل واحد في الأسبوع يُسمح فيه بالعمل من المنزل دون موافقة خاصة. أي يوم إضافي يتطلب تقديم \"النموذج 14\".",
+   "reference_en": {
+    "term": "flex day",
+    "definition": "One working day a week from home without special approval. An extra day requires \"form 14\"."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   },
+   "chain_questions_ar": [
+    "إذا أردت العمل من المنزل يوماً إضافياً غير يوم العمل المرن، فما المطلوب ومتى يجب تقديمه؟"
+   ],
+   "refs_ar_terms": [
+    "النموذج 14"
+   ]
+  },
+  {
+   "item": "int-form-14-ar",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "النموذج 14",
+   "variants_ar": [
+    "نموذج 14",
+    "النموذج-14"
+   ],
+   "definition_ar": "نموذج طلب العمل من المنزل. يُقدَّم إلى المدير المباشر حتى يوم الخميس من الأسبوع السابق.",
+   "reference_en": {
+    "term": "form 14",
+    "definition": "Request form for working from home, submitted to the direct manager by Thursday of the previous week."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   }
+  },
+  {
+   "item": "int-outage-ar",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "إجراء التعامل مع انقطاع الخدمة",
+   "variants_ar": [
+    "إجراء انقطاع الخدمة",
+    "إجراء التعامل مع انقطاع خدمة"
+   ],
+   "definition_ar": "إجراء التعامل مع عطل يؤدي إلى توقف خدمة مقدّمة للعملاء. يجب إبلاغ \"فريق المناوبة\" فوراً وفتح تذكرة.",
+   "reference_en": {
+    "term": "outage procedure",
+    "definition": "Procedure for a fault that stops customer service. Notify the \"on-call team\" immediately and open a ticket."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   },
+   "chain_questions_ar": [
+    "وفقاً لإجراء التعامل مع انقطاع الخدمة، من يجب إبلاغه، وكيف يمكن الوصول إليه؟"
+   ],
+   "refs_ar_terms": [
+    "فريق المناوبة"
+   ]
+  },
+  {
+   "item": "int-oncall-ar",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "فريق المناوبة",
+   "variants_ar": [
+    "فريق مناوبة"
+   ],
+   "definition_ar": "الفريق المتاح خارج ساعات العمل لمعالجة الأعطال الحرجة، ويمكن الوصول إليه عبر \"الخط 5\".",
+   "reference_en": {
+    "term": "on-call team",
+    "definition": "Available outside working hours for critical faults, reached through \"line 5\"."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   },
+   "chain_questions_ar": [
+    "كيف أتواصل مع فريق المناوبة ليلاً؟ ما الرقم؟"
+   ],
+   "refs_ar_terms": [
+    "الخط 5"
+   ]
+  },
+  {
+   "item": "int-line5-ar",
+   "kind": "internal company term (made up for the data)",
+   "domain": "internal",
+   "term_ar": "الخط 5",
+   "variants_ar": [
+    "خط 5",
+    "الخط-5"
+   ],
+   "definition_ar": "خط الهاتف الداخلي لفريق المناوبة على الرقم الداخلي 5555، ويُستخدم فقط للأعطال التي توقف خدمة مقدّمة للعملاء.",
+   "reference_en": {
+    "term": "line 5",
+    "definition": "The on-call team's internal line, extension 5555, only for faults that stop customer service."
+   },
+   "reference_he": {
+    "term": null,
+    "definition": null
+   }
+  },
+  {
+   "item": "missing:التضخم",
+   "kind": "term deliberately absent from the glossary (used to teach 'not found')",
+   "term_ar": "التضخم",
+   "rephrasings_ar": [
+    "تضخم"
+   ],
+   "general_meaning_ar": "ارتفاع مستمر في المستوى العام للأسعار، يعني انخفاض القوة الشرائية للنقود.",
+   "note": "Hebrew counterparts in the same list, for reference: אינפלציה, רווח גולמי, מסגרת אשראי, מסלול סגול, טופס 12, חלון אדום, שרת פרוקסי, ועדת חמישי, תיק לבן, מחזור הכנסות, נוהל כתום"
+  },
+  {
+   "item": "missing:الربح الإجمالي",
+   "kind": "term deliberately absent from the glossary (used to teach 'not found')",
+   "term_ar": "الربح الإجمالي",
+   "rephrasings_ar": [
+    "ربح إجمالي",
+    "إجمالي الربح"
+   ],
+   "general_meaning_ar": "الإيرادات من المبيعات مطروحاً منها تكلفة البضاعة المباعة، قبل المصروفات التشغيلية والتمويلية والضرائب.",
+   "note": "Hebrew counterparts in the same list, for reference: אינפלציה, רווח גולמי, מסגרת אשראי, מסלול סגול, טופס 12, חלון אדום, שרת פרוקסי, ועדת חמישי, תיק לבן, מחזור הכנסות, נוהל כתום"
+  },
+  {
+   "item": "missing:الحد الائتماني",
+   "kind": "term deliberately absent from the glossary (used to teach 'not found')",
+   "term_ar": "الحد الائتماني",
+   "rephrasings_ar": [
+    "حد ائتماني",
+    "سقف الائتمان"
+   ],
+   "general_meaning_ar": "أقصى مبلغ يسمح البنك أو الجهة المالية للعميل باستخدامه كقرض أو سحب على المكشوف.",
+   "note": "Hebrew counterparts in the same list, for reference: אינפלציה, רווח גולמי, מסגרת אשראי, מסלול סגול, טופס 12, חלון אדום, שרת פרוקסי, ועדת חמישי, תיק לבן, מחזור הכנסות, נוהל כתום"
+  },
+  {
+   "item": "missing:المسار البنفسجي",
+   "kind": "term deliberately absent from the glossary (used to teach 'not found')",
+   "term_ar": "المسار البنفسجي",
+   "rephrasings_ar": [
+    "مسار بنفسجي"
+   ],
+   "general_meaning_ar": null,
+   "note": "Hebrew counterparts in the same list, for reference: אינפלציה, רווח גולמי, מסגרת אשראי, מסלול סגול, טופס 12, חלון אדום, שרת פרוקסי, ועדת חמישי, תיק לבן, מחזור הכנסות, נוהל כתום"
+  },
+  {
+   "item": "missing:النموذج 12",
+   "kind": "term deliberately absent from the glossary (used to teach 'not found')",
+   "term_ar": "النموذج 12",
+   "rephrasings_ar": [
+    "نموذج 12",
+    "النموذج-12"
+   ],
+   "general_meaning_ar": null,
+   "note": "Hebrew counterparts in the same list, for reference: אינפלציה, רווח גולמי, מסגרת אשראי, מסלול סגול, טופס 12, חלון אדום, שרת פרוקסי, ועדת חמישי, תיק לבן, מחזור הכנסות, נוהל כתום"
+  },
+  {
+   "item": "missing:لجنة الخميس",
+   "kind": "term deliberately absent from the glossary (used to teach 'not found')",
+   "term_ar": "لجنة الخميس",
+   "rephrasings_ar": [
+    "لجنة يوم الخميس"
+   ],
+   "general_meaning_ar": null,
+   "note": "Hebrew counterparts in the same list, for reference: אינפלציה, רווח גולמי, מסגרת אשראי, מסלול סגול, טופס 12, חלון אדום, שרת פרוקסי, ועדת חמישי, תיק לבן, מחזור הכנסות, נוהל כתום"
+  },
+  {
+   "item": "missing:الخادم الوكيل",
+   "kind": "term deliberately absent from the glossary (used to teach 'not found')",
+   "term_ar": "الخادم الوكيل",
+   "rephrasings_ar": [
+    "خادم وكيل",
+    "البروكسي"
+   ],
+   "general_meaning_ar": "خادم وسيط بين جهاز المستخدم والخوادم الأخرى على الشبكة، يمرّر الطلبات نيابة عنه، ويُستخدم للتصفية أو الحماية أو التخزين المؤقت أو إخفاء عنوان IP.",
+   "note": "Hebrew counterparts in the same list, for reference: אינפלציה, רווח גולמי, מסגרת אשראי, מסלול סגול, טופס 12, חלון אדום, שרת פרוקסי, ועדת חמישי, תיק לבן, מחזור הכנסות, נוהל כתום"
+  },
+  {
+   "item": "missing:الملف الأبيض",
+   "kind": "term deliberately absent from the glossary (used to teach 'not found')",
+   "term_ar": "الملف الأبيض",
+   "rephrasings_ar": [
+    "ملف أبيض"
+   ],
+   "general_meaning_ar": null,
+   "note": "Hebrew counterparts in the same list, for reference: אינפלציה, רווח גולמי, מסגרת אשראי, מסלול סגול, טופס 12, חלון אדום, שרת פרוקסי, ועדת חמישי, תיק לבן, מחזור הכנסות, נוהל כתום"
+  },
+  {
+   "item": "missing:دورة الإيرادات",
+   "kind": "term deliberately absent from the glossary (used to teach 'not found')",
+   "term_ar": "دورة الإيرادات",
+   "rephrasings_ar": [
+    "دورة إيرادات"
+   ],
+   "general_meaning_ar": "سلسلة العمليات من بيع المنتج أو الخدمة مروراً بإصدار الفاتورة حتى تحصيل المبلغ.",
+   "note": "Hebrew counterparts in the same list, for reference: אינפלציה, רווח גולמי, מסגרת אשראי, מסלול סגול, טופס 12, חלון אדום, שרת פרוקסי, ועדת חמישי, תיק לבן, מחזור הכנסות, נוהל כתום"
+  },
+  {
+   "item": "country:france",
+   "kind": "knowledge-base fact",
+   "country_ar": "فرنسا",
+   "capital_ar": "باريس",
+   "currency_ar": "اليورو",
+   "reference_en": {
+    "country": "France",
+    "capital": "Paris",
+    "currency": "the euro"
+   }
+  },
+  {
+   "item": "country:germany",
+   "kind": "knowledge-base fact",
+   "country_ar": "ألمانيا",
+   "capital_ar": "برلين",
+   "currency_ar": "اليورو",
+   "reference_en": {
+    "country": "Germany",
+    "capital": "Berlin",
+    "currency": "the euro"
+   }
+  },
+  {
+   "item": "country:italy",
+   "kind": "knowledge-base fact",
+   "country_ar": "إيطاليا",
+   "capital_ar": "روما",
+   "currency_ar": "اليورو",
+   "reference_en": {
+    "country": "Italy",
+    "capital": "Rome",
+    "currency": "the euro"
+   }
+  },
+  {
+   "item": "country:spain",
+   "kind": "knowledge-base fact",
+   "country_ar": "إسبانيا",
+   "capital_ar": "مدريد",
+   "currency_ar": "اليورو",
+   "reference_en": {
+    "country": "Spain",
+    "capital": "Madrid",
+    "currency": "the euro"
+   }
+  },
+  {
+   "item": "country:greece",
+   "kind": "knowledge-base fact",
+   "country_ar": "اليونان",
+   "capital_ar": "أثينا",
+   "currency_ar": "اليورو",
+   "reference_en": {
+    "country": "Greece",
+    "capital": "Athens",
+    "currency": "the euro"
+   }
+  },
+  {
+   "item": "country:portugal",
+   "kind": "knowledge-base fact",
+   "country_ar": "البرتغال",
+   "capital_ar": "لشبونة",
+   "currency_ar": "اليورو",
+   "reference_en": {
+    "country": "Portugal",
+    "capital": "Lisbon",
+    "currency": "the euro"
+   }
+  },
+  {
+   "item": "country:netherlands",
+   "kind": "knowledge-base fact",
+   "country_ar": "هولندا",
+   "capital_ar": "أمستردام",
+   "currency_ar": "اليورو",
+   "reference_en": {
+    "country": "the Netherlands",
+    "capital": "Amsterdam",
+    "currency": "the euro"
+   }
+  },
+  {
+   "item": "country:poland",
+   "kind": "knowledge-base fact",
+   "country_ar": "بولندا",
+   "capital_ar": "وارسو",
+   "currency_ar": "الزلوتي البولندي",
+   "reference_en": {
+    "country": "Poland",
+    "capital": "Warsaw",
+    "currency": "the Polish zloty"
+   }
+  },
+  {
+   "item": "country:sweden",
+   "kind": "knowledge-base fact",
+   "country_ar": "السويد",
+   "capital_ar": "ستوكهولم",
+   "currency_ar": "الكرونة السويدية",
+   "reference_en": {
+    "country": "Sweden",
+    "capital": "Stockholm",
+    "currency": "the Swedish krona"
+   }
+  },
+  {
+   "item": "country:norway",
+   "kind": "knowledge-base fact",
+   "country_ar": "النرويج",
+   "capital_ar": "أوسلو",
+   "currency_ar": "الكرونة النرويجية",
+   "reference_en": {
+    "country": "Norway",
+    "capital": "Oslo",
+    "currency": "the Norwegian krone"
+   }
+  },
+  {
+   "item": "country:switzerland",
+   "kind": "knowledge-base fact",
+   "country_ar": "سويسرا",
+   "capital_ar": "برن",
+   "currency_ar": "الفرنك السويسري",
+   "reference_en": {
+    "country": "Switzerland",
+    "capital": "Bern",
+    "currency": "the Swiss franc"
+   }
+  },
+  {
+   "item": "country:uk",
+   "kind": "knowledge-base fact",
+   "country_ar": "المملكة المتحدة",
+   "capital_ar": "لندن",
+   "currency_ar": "الجنيه الإسترليني",
+   "reference_en": {
+    "country": "the United Kingdom",
+    "capital": "London",
+    "currency": "the pound sterling"
+   }
+  },
+  {
+   "item": "country:japan",
+   "kind": "knowledge-base fact",
+   "country_ar": "اليابان",
+   "capital_ar": "طوكيو",
+   "currency_ar": "الين الياباني",
+   "reference_en": {
+    "country": "Japan",
+    "capital": "Tokyo",
+    "currency": "the Japanese yen"
+   }
+  },
+  {
+   "item": "country:china",
+   "kind": "knowledge-base fact",
+   "country_ar": "الصين",
+   "capital_ar": "بكين",
+   "currency_ar": "اليوان الصيني",
+   "reference_en": {
+    "country": "China",
+    "capital": "Beijing",
+    "currency": "the Chinese yuan"
+   }
+  },
+  {
+   "item": "country:india",
+   "kind": "knowledge-base fact",
+   "country_ar": "الهند",
+   "capital_ar": "نيودلهي",
+   "currency_ar": "الروبية الهندية",
+   "reference_en": {
+    "country": "India",
+    "capital": "New Delhi",
+    "currency": "the Indian rupee"
+   }
+  },
+  {
+   "item": "country:south-korea",
+   "kind": "knowledge-base fact",
+   "country_ar": "كوريا الجنوبية",
+   "capital_ar": "سيول",
+   "currency_ar": "الوون الكوري الجنوبي",
+   "reference_en": {
+    "country": "South Korea",
+    "capital": "Seoul",
+    "currency": "the South Korean won"
+   }
+  },
+  {
+   "item": "country:jordan",
+   "kind": "knowledge-base fact",
+   "country_ar": "الأردن",
+   "capital_ar": "عمّان",
+   "currency_ar": "الدينار الأردني",
+   "reference_en": {
+    "country": "Jordan",
+    "capital": "Amman",
+    "currency": "the Jordanian dinar"
+   }
+  },
+  {
+   "item": "country:egypt",
+   "kind": "knowledge-base fact",
+   "country_ar": "مصر",
+   "capital_ar": "القاهرة",
+   "currency_ar": "الجنيه المصري",
+   "reference_en": {
+    "country": "Egypt",
+    "capital": "Cairo",
+    "currency": "the Egyptian pound"
+   }
+  },
+  {
+   "item": "country:morocco",
+   "kind": "knowledge-base fact",
+   "country_ar": "المغرب",
+   "capital_ar": "الرباط",
+   "currency_ar": "الدرهم المغربي",
+   "reference_en": {
+    "country": "Morocco",
+    "capital": "Rabat",
+    "currency": "the Moroccan dirham"
+   }
+  },
+  {
+   "item": "country:canada",
+   "kind": "knowledge-base fact",
+   "country_ar": "كندا",
+   "capital_ar": "أوتاوا",
+   "currency_ar": "الدولار الكندي",
+   "reference_en": {
+    "country": "Canada",
+    "capital": "Ottawa",
+    "currency": "the Canadian dollar"
+   }
+  },
+  {
+   "item": "country:mexico",
+   "kind": "knowledge-base fact",
+   "country_ar": "المكسيك",
+   "capital_ar": "مكسيكو سيتي",
+   "currency_ar": "البيزو المكسيكي",
+   "reference_en": {
+    "country": "Mexico",
+    "capital": "Mexico City",
+    "currency": "the Mexican peso"
+   }
+  },
+  {
+   "item": "country:brazil",
+   "kind": "knowledge-base fact",
+   "country_ar": "البرازيل",
+   "capital_ar": "برازيليا",
+   "currency_ar": "الريال البرازيلي",
+   "reference_en": {
+    "country": "Brazil",
+    "capital": "Brasília",
+    "currency": "the Brazilian real"
+   }
+  },
+  {
+   "item": "country:argentina",
+   "kind": "knowledge-base fact",
+   "country_ar": "الأرجنتين",
+   "capital_ar": "بوينس آيرس",
+   "currency_ar": "البيزو الأرجنتيني",
+   "reference_en": {
+    "country": "Argentina",
+    "capital": "Buenos Aires",
+    "currency": "the Argentine peso"
+   }
+  },
+  {
+   "item": "country:australia",
+   "kind": "knowledge-base fact",
+   "country_ar": "أستراليا",
+   "capital_ar": "كانبرا",
+   "currency_ar": "الدولار الأسترالي",
+   "reference_en": {
+    "country": "Australia",
+    "capital": "Canberra",
+    "currency": "the Australian dollar"
+   }
+  },
+  {
+   "item": "continents",
+   "kind": "knowledge-base fact",
+   "continents_ar": {
+    "europe": "أوروبا",
+    "asia": "آسيا",
+    "africa": "أفريقيا",
+    "north_america": "أمريكا الشمالية",
+    "south_america": "أمريكا الجنوبية",
+    "oceania": "أوقيانوسيا"
+   }
+  }
+ ],
+ "results": {
+  "gpt-6-luna": {
+   "country:italy": {
+    "item": "country:italy",
+    "ok": true,
+    "issues": []
+   },
+   "country:spain": {
+    "item": "country:spain",
+    "ok": true,
+    "issues": []
+   },
+   "country:greece": {
+    "item": "country:greece",
+    "ok": true,
+    "issues": []
+   },
+   "country:portugal": {
+    "item": "country:portugal",
+    "ok": true,
+    "issues": []
+   },
+   "country:netherlands": {
+    "item": "country:netherlands",
+    "ok": true,
+    "issues": []
+   },
+   "country:poland": {
+    "item": "country:poland",
+    "ok": true,
+    "issues": []
+   },
+   "country:sweden": {
+    "item": "country:sweden",
+    "ok": true,
+    "issues": []
+   },
+   "country:norway": {
+    "item": "country:norway",
+    "ok": true,
+    "issues": []
+   },
+   "country:switzerland": {
+    "item": "country:switzerland",
+    "ok": true,
+    "issues": []
+   },
+   "country:uk": {
+    "item": "country:uk",
+    "ok": true,
+    "issues": []
+   },
+   "country:japan": {
+    "item": "country:japan",
+    "ok": true,
+    "issues": []
+   },
+   "country:china": {
+    "item": "country:china",
+    "ok": true,
+    "issues": []
+   },
+   "country:india": {
+    "item": "country:india",
+    "ok": true,
+    "issues": []
+   },
+   "country:south-korea": {
+    "item": "country:south-korea",
+    "ok": true,
+    "issues": []
+   },
+   "country:jordan": {
+    "item": "country:jordan",
+    "ok": true,
+    "issues": []
+   },
+   "country:egypt": {
+    "item": "country:egypt",
+    "ok": true,
+    "issues": []
+   },
+   "country:morocco": {
+    "item": "country:morocco",
+    "ok": true,
+    "issues": []
+   },
+   "country:canada": {
+    "item": "country:canada",
+    "ok": true,
+    "issues": []
+   },
+   "country:mexico": {
+    "item": "country:mexico",
+    "ok": true,
+    "issues": []
+   },
+   "country:brazil": {
+    "item": "country:brazil",
+    "ok": true,
+    "issues": []
+   },
+   "country:argentina": {
+    "item": "country:argentina",
+    "ok": true,
+    "issues": []
+   },
+   "country:australia": {
+    "item": "country:australia",
+    "ok": true,
+    "issues": []
+   },
+   "continents": {
+    "item": "continents",
+    "ok": false,
+    "issues": [
+     {
+      "field": "continents_ar",
+      "severity": "major",
+      "problem": "The list omits Antarctica, which is conventionally included among the continents; the list otherwise treats North and South America separately.",
+      "fix": "{\"europe\":\"أوروبا\",\"asia\":\"آسيا\",\"africa\":\"أفريقيا\",\"north_america\":\"أمريكا الشمالية\",\"south_america\":\"أمريكا الجنوبية\",\"oceania\":\"أوقيانوسيا\",\"antarctica\":\"القارة القطبية الجنوبية\"}"
+     }
+    ]
+   },
+   "med-vaccine": {
+    "item": "med-vaccine",
+    "ok": true,
+    "issues": []
+   },
+   "hr-notice": {
+    "item": "hr-notice",
+    "ok": true,
+    "issues": []
+   },
+   "hr-severance": {
+    "item": "hr-severance",
+    "ok": true,
+    "issues": []
+   },
+   "hr-probation": {
+    "item": "hr-probation",
+    "ok": true,
+    "issues": []
+   },
+   "med-endurance": {
+    "item": "med-endurance",
+    "ok": true,
+    "issues": []
+   },
+   "eng-prototype": {
+    "item": "eng-prototype",
+    "ok": true,
+    "issues": []
+   },
+   "eng-preventive-maintenance": {
+    "item": "eng-preventive-maintenance",
+    "ok": true,
+    "issues": []
+   },
+   "gen-ceo": {
+    "item": "gen-ceo",
+    "ok": true,
+    "issues": []
+   },
+   "fin-compound-interest": {
+    "item": "fin-compound-interest",
+    "ok": false,
+    "issues": [
+     {
+      "field": "definition_ar",
+      "severity": "minor",
+      "problem": "«الادخار» means the act of saving, not the savings balance that grows. «المدخرات» is more accurate here.",
+      "fix": "فائدة تُحسب على أصل المبلغ وعلى الفوائد المتراكمة من الفترات السابقة، فينمو الدين أو المدخرات بوتيرة متسارعة."
+     }
+    ]
+   },
+   "fin-liquidity": {
+    "item": "fin-liquidity",
+    "ok": true,
+    "issues": []
+   },
+   "fin-hedging": {
+    "item": "fin-hedging",
+    "ok": true,
+    "issues": []
+   },
+   "fin-balance-sheet": {
+    "item": "fin-balance-sheet",
+    "ok": true,
+    "issues": []
+   },
+   "fin-dividend": {
+    "item": "fin-dividend",
+    "ok": true,
+    "issues": []
+   },
+   "it-firewall": {
+    "item": "it-firewall",
+    "ok": true,
+    "issues": []
+   },
+   "it-encryption": {
+    "item": "it-encryption",
+    "ok": true,
+    "issues": []
+   },
+   "it-cache": {
+    "item": "it-cache",
+    "ok": true,
+    "issues": []
+   },
+   "it-backup": {
+    "item": "it-backup",
+    "ok": true,
+    "issues": []
+   },
+   "legal-poa": {
+    "item": "legal-poa",
+    "ok": true,
+    "issues": []
+   },
+   "legal-nda": {
+    "item": "legal-nda",
+    "ok": true,
+    "issues": []
+   },
+   "legal-limitation": {
+    "item": "legal-limitation",
+    "ok": true,
+    "issues": []
+   },
+   "legal-guarantee": {
+    "item": "legal-guarantee",
+    "ok": true,
+    "issues": []
+   },
+   "med-blood-pressure": {
+    "item": "med-blood-pressure",
+    "ok": true,
+    "issues": []
+   },
+   "med-antibiotic": {
+    "item": "med-antibiotic",
+    "ok": true,
+    "issues": []
+   },
+   "med-inflammation": {
+    "item": "med-inflammation",
+    "ok": true,
+    "issues": []
+   },
+   "missing:المسار البنفسجي": {
+    "item": "missing:المسار البنفسجي",
+    "ok": true,
+    "issues": []
+   },
+   "missing:النموذج 12": {
+    "item": "missing:النموذج 12",
+    "ok": true,
+    "issues": []
+   },
+   "missing:لجنة الخميس": {
+    "item": "missing:لجنة الخميس",
+    "ok": true,
+    "issues": []
+   },
+   "missing:الخادم الوكيل": {
+    "item": "missing:الخادم الوكيل",
+    "ok": true,
+    "issues": []
+   },
+   "missing:الملف الأبيض": {
+    "item": "missing:الملف الأبيض",
+    "ok": true,
+    "issues": []
+   },
+   "missing:دورة الإيرادات": {
+    "item": "missing:دورة الإيرادات",
+    "ok": false,
+    "issues": [
+     {
+      "field": "term_ar",
+      "severity": "major",
+      "problem": "The Hebrew counterpart מחזור הכנסות means revenue turnover or volume of revenue, not a revenue cycle. The Arabic term therefore refers to a different concept.",
+      "fix": "حجم الإيرادات"
+     },
+     {
+      "field": "rephrasings_ar",
+      "severity": "major",
+      "problem": "Both variants refer to a revenue cycle, which does not match the Hebrew counterpart’s meaning of revenue turnover or volume of revenue.",
+      "fix": "حجم الإيرادات"
+     },
+     {
+      "field": "general_meaning_ar",
+      "severity": "major",
+      "problem": "The definition describes the revenue-cycle process, not revenue turnover or volume of revenue.",
+      "fix": "إجمالي الإيرادات التي تحققها الشركة خلال فترة معينة."
+     }
+    ]
+   },
+   "country:france": {
+    "item": "country:france",
+    "ok": true,
+    "issues": []
+   },
+   "country:germany": {
+    "item": "country:germany",
+    "ok": true,
+    "issues": []
+   },
+   "int-green-file": {
+    "item": "int-green-file",
+    "ok": true,
+    "issues": []
+   },
+   "int-zero-point": {
+    "item": "int-zero-point",
+    "ok": true,
+    "issues": []
+   },
+   "int-transit-card": {
+    "item": "int-transit-card",
+    "ok": true,
+    "issues": []
+   },
+   "int-tuesday-committee": {
+    "item": "int-tuesday-committee",
+    "ok": true,
+    "issues": []
+   },
+   "int-yellow-track-ar": {
+    "item": "int-yellow-track-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-leak-ar": {
+    "item": "int-leak-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-form-22-ar": {
+    "item": "int-form-22-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-cyber-center-ar": {
+    "item": "int-cyber-center-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-flex-day-ar": {
+    "item": "int-flex-day-ar",
+    "ok": false,
+    "issues": [
+     {
+      "field": "chain_questions_ar",
+      "severity": "major",
+      "problem": "The question includes the referenced term «يوم العمل المرن», contrary to the requirement that chain questions not contain the term being looked up.",
+      "fix": "إذا أردت العمل من المنزل يوماً إضافياً، فما المطلوب ومتى يجب تقديمه؟"
+     }
+    ]
+   },
+   "int-form-14-ar": {
+    "item": "int-form-14-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-outage-ar": {
+    "item": "int-outage-ar",
+    "ok": false,
+    "issues": [
+     {
+      "field": "chain_questions_ar",
+      "severity": "major",
+      "problem": "The question includes the referenced term «إجراء التعامل مع انقطاع الخدمة», contrary to the requirement that chain questions not contain the term being looked up.",
+      "fix": "وفقاً للإجراء الخاص بتوقف خدمة العملاء، من يجب إبلاغه، وكيف يمكن الوصول إليه؟"
+     }
+    ]
+   },
+   "int-oncall-ar": {
+    "item": "int-oncall-ar",
+    "ok": false,
+    "issues": [
+     {
+      "field": "chain_questions_ar",
+      "severity": "major",
+      "problem": "The question includes the referenced term «فريق المناوبة», contrary to the requirement that chain questions not contain the term being looked up.",
+      "fix": "كيف أتواصل ليلاً مع الفريق المتاح خارج ساعات العمل؟ ما الرقم؟"
+     }
+    ]
+   },
+   "int-line5-ar": {
+    "item": "int-line5-ar",
+    "ok": true,
+    "issues": []
+   },
+   "missing:التضخم": {
+    "item": "missing:التضخم",
+    "ok": true,
+    "issues": []
+   },
+   "missing:الربح الإجمالي": {
+    "item": "missing:الربح الإجمالي",
+    "ok": false,
+    "issues": [
+     {
+      "field": "general_meaning_ar",
+      "severity": "major",
+      "problem": "«مطروحاً منها» does not agree in gender with «الإيرادات» as written. Rephrase to avoid the agreement problem.",
+      "fix": "الفرق بين إيرادات المبيعات وتكلفة البضاعة المباعة، قبل احتساب المصروفات التشغيلية والتمويلية والضرائب."
+     }
+    ]
+   },
+   "missing:الحد الائتماني": {
+    "item": "missing:الحد الائتماني",
+    "ok": true,
+    "issues": []
+   }
+  },
+  "gpt-5.5": {
+   "country:italy": {
+    "item": "country:italy",
+    "ok": true,
+    "issues": []
+   },
+   "country:spain": {
+    "item": "country:spain",
+    "ok": true,
+    "issues": []
+   },
+   "country:greece": {
+    "item": "country:greece",
+    "ok": true,
+    "issues": []
+   },
+   "country:portugal": {
+    "item": "country:portugal",
+    "ok": true,
+    "issues": []
+   },
+   "country:netherlands": {
+    "item": "country:netherlands",
+    "ok": true,
+    "issues": []
+   },
+   "country:poland": {
+    "item": "country:poland",
+    "ok": true,
+    "issues": []
+   },
+   "country:sweden": {
+    "item": "country:sweden",
+    "ok": true,
+    "issues": []
+   },
+   "country:norway": {
+    "item": "country:norway",
+    "ok": true,
+    "issues": []
+   },
+   "country:switzerland": {
+    "item": "country:switzerland",
+    "ok": true,
+    "issues": []
+   },
+   "country:uk": {
+    "item": "country:uk",
+    "ok": true,
+    "issues": []
+   },
+   "country:japan": {
+    "item": "country:japan",
+    "ok": true,
+    "issues": []
+   },
+   "country:china": {
+    "item": "country:china",
+    "ok": true,
+    "issues": []
+   },
+   "country:india": {
+    "item": "country:india",
+    "ok": true,
+    "issues": []
+   },
+   "country:south-korea": {
+    "item": "country:south-korea",
+    "ok": true,
+    "issues": []
+   },
+   "country:jordan": {
+    "item": "country:jordan",
+    "ok": true,
+    "issues": []
+   },
+   "country:egypt": {
+    "item": "country:egypt",
+    "ok": true,
+    "issues": []
+   },
+   "it-backup": {
+    "item": "it-backup",
+    "ok": true,
+    "issues": []
+   },
+   "legal-poa": {
+    "item": "legal-poa",
+    "ok": true,
+    "issues": []
+   },
+   "legal-nda": {
+    "item": "legal-nda",
+    "ok": true,
+    "issues": []
+   },
+   "legal-limitation": {
+    "item": "legal-limitation",
+    "ok": true,
+    "issues": []
+   },
+   "legal-guarantee": {
+    "item": "legal-guarantee",
+    "ok": true,
+    "issues": []
+   },
+   "med-blood-pressure": {
+    "item": "med-blood-pressure",
+    "ok": true,
+    "issues": []
+   },
+   "med-antibiotic": {
+    "item": "med-antibiotic",
+    "ok": true,
+    "issues": []
+   },
+   "med-inflammation": {
+    "item": "med-inflammation",
+    "ok": true,
+    "issues": []
+   },
+   "fin-compound-interest": {
+    "item": "fin-compound-interest",
+    "ok": true,
+    "issues": []
+   },
+   "fin-liquidity": {
+    "item": "fin-liquidity",
+    "ok": true,
+    "issues": []
+   },
+   "fin-hedging": {
+    "item": "fin-hedging",
+    "ok": true,
+    "issues": []
+   },
+   "fin-balance-sheet": {
+    "item": "fin-balance-sheet",
+    "ok": true,
+    "issues": []
+   },
+   "fin-dividend": {
+    "item": "fin-dividend",
+    "ok": true,
+    "issues": []
+   },
+   "it-firewall": {
+    "item": "it-firewall",
+    "ok": true,
+    "issues": []
+   },
+   "it-encryption": {
+    "item": "it-encryption",
+    "ok": true,
+    "issues": []
+   },
+   "it-cache": {
+    "item": "it-cache",
+    "ok": true,
+    "issues": []
+   },
+   "country:morocco": {
+    "item": "country:morocco",
+    "ok": true,
+    "issues": []
+   },
+   "country:canada": {
+    "item": "country:canada",
+    "ok": true,
+    "issues": []
+   },
+   "country:mexico": {
+    "item": "country:mexico",
+    "ok": true,
+    "issues": []
+   },
+   "country:brazil": {
+    "item": "country:brazil",
+    "ok": true,
+    "issues": []
+   },
+   "country:argentina": {
+    "item": "country:argentina",
+    "ok": true,
+    "issues": []
+   },
+   "country:australia": {
+    "item": "country:australia",
+    "ok": true,
+    "issues": []
+   },
+   "continents": {
+    "item": "continents",
+    "ok": false,
+    "issues": [
+     {
+      "field": "continents_ar",
+      "severity": "major",
+      "problem": "The list of continents is incomplete if this item is meant to list the standard world continents: Antarctica is missing. The usual Arabic term is القارة القطبية الجنوبية, and أنتاركتيكا is also used.",
+      "fix": "القارة القطبية الجنوبية"
+     }
+    ]
+   },
+   "med-vaccine": {
+    "item": "med-vaccine",
+    "ok": true,
+    "issues": []
+   },
+   "hr-notice": {
+    "item": "hr-notice",
+    "ok": false,
+    "issues": [
+     {
+      "field": "variants_ar",
+      "severity": "major",
+      "problem": "The variant \"الإشعار المسبق\" means \"advance notice\" itself, not the notice period. It can refer to the notification rather than the time between notice and the last working day.",
+      "fix": "فترة الإشعار المسبق"
+     }
+    ]
+   },
+   "hr-severance": {
+    "item": "hr-severance",
+    "ok": true,
+    "issues": []
+   },
+   "hr-probation": {
+    "item": "hr-probation",
+    "ok": true,
+    "issues": []
+   },
+   "med-endurance": {
+    "item": "med-endurance",
+    "ok": true,
+    "issues": []
+   },
+   "eng-prototype": {
+    "item": "eng-prototype",
+    "ok": true,
+    "issues": []
+   },
+   "eng-preventive-maintenance": {
+    "item": "eng-preventive-maintenance",
+    "ok": true,
+    "issues": []
+   },
+   "gen-ceo": {
+    "item": "gen-ceo",
+    "ok": true,
+    "issues": []
+   },
+   "missing:المسار البنفسجي": {
+    "item": "missing:المسار البنفسجي",
+    "ok": true,
+    "issues": []
+   },
+   "missing:النموذج 12": {
+    "item": "missing:النموذج 12",
+    "ok": true,
+    "issues": []
+   },
+   "missing:لجنة الخميس": {
+    "item": "missing:لجنة الخميس",
+    "ok": true,
+    "issues": []
+   },
+   "missing:الخادم الوكيل": {
+    "item": "missing:الخادم الوكيل",
+    "ok": true,
+    "issues": []
+   },
+   "missing:الملف الأبيض": {
+    "item": "missing:الملف الأبيض",
+    "ok": true,
+    "issues": []
+   },
+   "missing:دورة الإيرادات": {
+    "item": "missing:دورة الإيرادات",
+    "ok": false,
+    "issues": [
+     {
+      "field": "term_ar / rephrasings_ar / general_meaning_ar",
+      "severity": "major",
+      "problem": "The Arabic term means 'revenue cycle', and the definition also describes the revenue cycle process from sale to invoicing to collection. The Hebrew counterpart מחזור הכנסות normally means revenue turnover / volume of revenues, not the operational revenue cycle.",
+      "fix": "term_ar: \"حجم الإيرادات\"; rephrasings_ar: [\"حجم إيرادات\", \"إجمالي الإيرادات\", \"دوران الإيرادات\"]; general_meaning_ar: \"إجمالي الإيرادات التي تحققها الشركة من بيع منتجاتها أو خدماتها خلال فترة محددة.\""
+     }
+    ]
+   },
+   "country:france": {
+    "item": "country:france",
+    "ok": true,
+    "issues": []
+   },
+   "country:germany": {
+    "item": "country:germany",
+    "ok": true,
+    "issues": []
+   },
+   "int-green-file": {
+    "item": "int-green-file",
+    "ok": true,
+    "issues": []
+   },
+   "int-zero-point": {
+    "item": "int-zero-point",
+    "ok": true,
+    "issues": []
+   },
+   "int-transit-card": {
+    "item": "int-transit-card",
+    "ok": true,
+    "issues": []
+   },
+   "int-tuesday-committee": {
+    "item": "int-tuesday-committee",
+    "ok": true,
+    "issues": []
+   },
+   "int-yellow-track-ar": {
+    "item": "int-yellow-track-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-leak-ar": {
+    "item": "int-leak-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-form-22-ar": {
+    "item": "int-form-22-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-cyber-center-ar": {
+    "item": "int-cyber-center-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-flex-day-ar": {
+    "item": "int-flex-day-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-form-14-ar": {
+    "item": "int-form-14-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-outage-ar": {
+    "item": "int-outage-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-oncall-ar": {
+    "item": "int-oncall-ar",
+    "ok": true,
+    "issues": []
+   },
+   "int-line5-ar": {
+    "item": "int-line5-ar",
+    "ok": true,
+    "issues": []
+   },
+   "missing:التضخم": {
+    "item": "missing:التضخم",
+    "ok": true,
+    "issues": []
+   },
+   "missing:الربح الإجمالي": {
+    "item": "missing:الربح الإجمالي",
+    "ok": true,
+    "issues": []
+   },
+   "missing:الحد الائتماني": {
+    "item": "missing:الحد الائتماني",
+    "ok": true,
+    "issues": []
+   }
+  }
+ },
+ "missing": {
+  "gpt-6-luna": [],
+  "gpt-5.5": []
+ },
+ "tokens": 43731
+}
