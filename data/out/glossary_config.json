@@ -1,0 +1,38 @@
+{
+ "scenario_weights": {
+  "hit_single": 17,
+  "parallel": 7,
+  "miss": 10,
+  "retry": 4,
+  "translate": 5,
+  "multi_turn": 9,
+  "no_call": 8,
+  "list_domain": 3,
+  "general_search": 7,
+  "exact_reform": 8,
+  "chain": 12
+ },
+ "required_frac": 0.4,
+ "optional_system_frac": 0.3,
+ "exact_frac": 0.5,
+ "snippet_frac": 0.3,
+ "max_reformulations": 2,
+ "fetch_note_frac": 0.6,
+ "kb_tool_frac": 0.2,
+ "kb_answer_prefix_frac": 0.5,
+ "max_rows_per_term": 60,
+ "ranking": {
+  "n_results": [
+   3,
+   5
+  ],
+  "rank_weights": [
+   50,
+   20,
+   15,
+   10,
+   5
+  ],
+  "snippet_frac": 0.45
+ }
+}

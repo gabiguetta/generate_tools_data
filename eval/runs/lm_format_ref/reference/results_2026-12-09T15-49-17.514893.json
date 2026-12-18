@@ -1,0 +1,1122 @@
+{
+  "results": {
+    "glossary_tools_hit_single": {
+      "name": "glossary_tools_hit_single",
+      "alias": "hit_single",
+      "sample_len": 59,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "call_parsed,none": 1.0,
+      "call_parsed_stderr,none": 0.0,
+      "right_tool,none": 1.0,
+      "right_tool_stderr,none": 0.0,
+      "args_valid,none": 1.0,
+      "args_valid_stderr,none": 0.0,
+      "args_match,none": 1.0,
+      "args_match_stderr,none": 0.0,
+      "exec_ok,none": 1.0,
+      "exec_ok_stderr,none": 0.0,
+      "answer_lang,none": 1.0,
+      "answer_lang_stderr,none": 0.0
+    },
+    "glossary_tools_internal_hit": {
+      "name": "glossary_tools_internal_hit",
+      "alias": "internal_hit",
+      "sample_len": 36,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "call_parsed,none": 1.0,
+      "call_parsed_stderr,none": 0.0,
+      "right_tool,none": 1.0,
+      "right_tool_stderr,none": 0.0,
+      "args_valid,none": 1.0,
+      "args_valid_stderr,none": 0.0,
+      "args_match,none": 1.0,
+      "args_match_stderr,none": 0.0,
+      "exec_ok,none": 1.0,
+      "exec_ok_stderr,none": 0.0,
+      "answer_lang,none": 1.0,
+      "answer_lang_stderr,none": 0.0
+    },
+    "glossary_tools_parallel": {
+      "name": "glossary_tools_parallel",
+      "alias": "parallel",
+      "sample_len": 44,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "call_parsed,none": 1.0,
+      "call_parsed_stderr,none": 0.0,
+      "right_tool,none": 1.0,
+      "right_tool_stderr,none": 0.0,
+      "args_valid,none": 1.0,
+      "args_valid_stderr,none": 0.0,
+      "args_match,none": 1.0,
+      "args_match_stderr,none": 0.0,
+      "exec_ok,none": 1.0,
+      "exec_ok_stderr,none": 0.0,
+      "answer_lang,none": 1.0,
+      "answer_lang_stderr,none": 0.0
+    },
+    "glossary_tools_miss": {
+      "name": "glossary_tools_miss",
+      "alias": "miss",
+      "sample_len": 40,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "call_parsed,none": 1.0,
+      "call_parsed_stderr,none": 0.0,
+      "right_tool,none": 1.0,
+      "right_tool_stderr,none": 0.0,
+      "args_valid,none": 1.0,
+      "args_valid_stderr,none": 0.0,
+      "args_match,none": 1.0,
+      "args_match_stderr,none": 0.0,
+      "exec_ok,none": 1.0,
+      "exec_ok_stderr,none": 0.0,
+      "answer_lang,none": 1.0,
+      "answer_lang_stderr,none": 0.0
+    },
+    "glossary_tools_retry": {
+      "name": "glossary_tools_retry",
+      "alias": "retry",
+      "sample_len": 17,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "call_parsed,none": 1.0,
+      "call_parsed_stderr,none": 0.0,
+      "right_tool,none": 1.0,
+      "right_tool_stderr,none": 0.0,
+      "args_valid,none": 1.0,
+      "args_valid_stderr,none": 0.0,
+      "args_match,none": 1.0,
+      "args_match_stderr,none": 0.0,
+      "exec_ok,none": 1.0,
+      "exec_ok_stderr,none": 0.0,
+      "answer_lang,none": 1.0,
+      "answer_lang_stderr,none": 0.0
+    },
+    "glossary_tools_translate": {
+      "name": "glossary_tools_translate",
+      "alias": "translate",
+      "sample_len": 21,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "call_parsed,none": 1.0,
+      "call_parsed_stderr,none": 0.0,
+      "right_tool,none": 1.0,
+      "right_tool_stderr,none": 0.0,
+      "args_valid,none": 1.0,
+      "args_valid_stderr,none": 0.0,
+      "args_match,none": 1.0,
+      "args_match_stderr,none": 0.0,
+      "exec_ok,none": 1.0,
+      "exec_ok_stderr,none": 0.0,
+      "answer_lang,none": 1.0,
+      "answer_lang_stderr,none": 0.0
+    },
+    "glossary_tools_multi_turn": {
+      "name": "glossary_tools_multi_turn",
+      "alias": "multi_turn",
+      "sample_len": 44,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "call_parsed,none": 1.0,
+      "call_parsed_stderr,none": 0.0,
+      "right_tool,none": 1.0,
+      "right_tool_stderr,none": 0.0,
+      "args_valid,none": 1.0,
+      "args_valid_stderr,none": 0.0,
+      "args_match,none": 1.0,
+      "args_match_stderr,none": 0.0,
+      "exec_ok,none": 1.0,
+      "exec_ok_stderr,none": 0.0,
+      "no_call_correct,none": 1.0,
+      "no_call_correct_stderr,none": 0.0,
+      "answer_lang,none": 1.0,
+      "answer_lang_stderr,none": 0.0
+    },
+    "glossary_tools_no_call": {
+      "name": "glossary_tools_no_call",
+      "alias": "no_call",
+      "sample_len": 29,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "no_call_correct,none": 1.0,
+      "no_call_correct_stderr,none": 0.0,
+      "answer_lang,none": 1.0,
+      "answer_lang_stderr,none": 0.0
+    },
+    "glossary_tools_list_domain": {
+      "name": "glossary_tools_list_domain",
+      "alias": "list_domain",
+      "sample_len": 10,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "call_parsed,none": 1.0,
+      "call_parsed_stderr,none": 0.0,
+      "right_tool,none": 1.0,
+      "right_tool_stderr,none": 0.0,
+      "args_valid,none": 1.0,
+      "args_valid_stderr,none": 0.0,
+      "args_match,none": 1.0,
+      "args_match_stderr,none": 0.0,
+      "exec_ok,none": 1.0,
+      "exec_ok_stderr,none": 0.0,
+      "answer_lang,none": 1.0,
+      "answer_lang_stderr,none": 0.0
+    },
+    "glossary_tools": {
+      "alias": "glossary_tools",
+      "name": "glossary_tools",
+      "sample_len": 300,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "call_parsed,none": 1.0,
+      "call_parsed_stderr,none": 0.0,
+      "right_tool,none": 1.0,
+      "right_tool_stderr,none": 0.0,
+      "args_match,none": 1.0,
+      "args_match_stderr,none": 0.0,
+      "no_call_correct,none": 1.0,
+      "no_call_correct_stderr,none": 0.0,
+      "sample_count": {
+        "task_success,none": 300,
+        "call_parsed,none": 271,
+        "right_tool,none": 271,
+        "args_match,none": 271,
+        "no_call_correct,none": 49
+      }
+    }
+  },
+  "groups": {
+    "glossary_tools": {
+      "alias": "glossary_tools",
+      "name": "glossary_tools",
+      "sample_len": 300,
+      "task_success,none": 1.0,
+      "task_success_stderr,none": 0.0,
+      "call_parsed,none": 1.0,
+      "call_parsed_stderr,none": 0.0,
+      "right_tool,none": 1.0,
+      "right_tool_stderr,none": 0.0,
+      "args_match,none": 1.0,
+      "args_match_stderr,none": 0.0,
+      "no_call_correct,none": 1.0,
+      "no_call_correct_stderr,none": 0.0,
+      "sample_count": {
+        "task_success,none": 300,
+        "call_parsed,none": 271,
+        "right_tool,none": 271,
+        "args_match,none": 271,
+        "no_call_correct,none": 49
+      }
+    }
+  },
+  "group_subtasks": {
+    "glossary_tools": [
+      "glossary_tools_hit_single",
+      "glossary_tools_internal_hit",
+      "glossary_tools_parallel",
+      "glossary_tools_miss",
+      "glossary_tools_retry",
+      "glossary_tools_translate",
+      "glossary_tools_multi_turn",
+      "glossary_tools_no_call",
+      "glossary_tools_list_domain"
+    ]
+  },
+  "configs": {
+    "glossary_tools_hit_single": {
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "c:\\Projects\\generate_tools_data\\data\\out\\glossary_eval.jsonl"
+        }
+      },
+      "test_split": "test",
+      "output_type": "multi_turn_tool_use",
+      "tool_registry": "c:\\Projects\\generate_tools_data\\eval\\registry_glossary.py",
+      "doc_to_text": "messages",
+      "doc_to_target": "reference",
+      "num_fewshot": 0,
+      "generation_kwargs": {
+        "temperature": 0.0,
+        "max_steps_per_turn": 6
+      },
+      "metric_list": [
+        {
+          "metric": "task_success",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "call_parsed",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "right_tool",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_valid",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "exec_ok",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "no_call_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_lang",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_judge",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "metadata": {
+        "version": 1.0,
+        "config_source": "eval\\tasks\\glossary_tools\\glossary_tools_hit_single.yaml"
+      },
+      "task": "glossary_tools_hit_single",
+      "task_alias": "hit_single",
+      "process_docs_filter": {
+        "subset": "hit_single"
+      },
+      "repeats": 1
+    },
+    "glossary_tools_internal_hit": {
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "c:\\Projects\\generate_tools_data\\data\\out\\glossary_eval.jsonl"
+        }
+      },
+      "test_split": "test",
+      "output_type": "multi_turn_tool_use",
+      "tool_registry": "c:\\Projects\\generate_tools_data\\eval\\registry_glossary.py",
+      "doc_to_text": "messages",
+      "doc_to_target": "reference",
+      "num_fewshot": 0,
+      "generation_kwargs": {
+        "temperature": 0.0,
+        "max_steps_per_turn": 6
+      },
+      "metric_list": [
+        {
+          "metric": "task_success",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "call_parsed",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "right_tool",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_valid",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "exec_ok",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "no_call_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_lang",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_judge",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "metadata": {
+        "version": 1.0,
+        "config_source": "eval\\tasks\\glossary_tools\\glossary_tools_internal_hit.yaml"
+      },
+      "task": "glossary_tools_internal_hit",
+      "task_alias": "internal_hit",
+      "process_docs_filter": {
+        "subset": "internal_hit"
+      },
+      "repeats": 1
+    },
+    "glossary_tools_list_domain": {
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "c:\\Projects\\generate_tools_data\\data\\out\\glossary_eval.jsonl"
+        }
+      },
+      "test_split": "test",
+      "output_type": "multi_turn_tool_use",
+      "tool_registry": "c:\\Projects\\generate_tools_data\\eval\\registry_glossary.py",
+      "doc_to_text": "messages",
+      "doc_to_target": "reference",
+      "num_fewshot": 0,
+      "generation_kwargs": {
+        "temperature": 0.0,
+        "max_steps_per_turn": 6
+      },
+      "metric_list": [
+        {
+          "metric": "task_success",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "call_parsed",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "right_tool",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_valid",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "exec_ok",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "no_call_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_lang",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_judge",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "metadata": {
+        "version": 1.0,
+        "config_source": "eval\\tasks\\glossary_tools\\glossary_tools_list_domain.yaml"
+      },
+      "task": "glossary_tools_list_domain",
+      "task_alias": "list_domain",
+      "process_docs_filter": {
+        "subset": "list_domain"
+      },
+      "repeats": 1
+    },
+    "glossary_tools_miss": {
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "c:\\Projects\\generate_tools_data\\data\\out\\glossary_eval.jsonl"
+        }
+      },
+      "test_split": "test",
+      "output_type": "multi_turn_tool_use",
+      "tool_registry": "c:\\Projects\\generate_tools_data\\eval\\registry_glossary.py",
+      "doc_to_text": "messages",
+      "doc_to_target": "reference",
+      "num_fewshot": 0,
+      "generation_kwargs": {
+        "temperature": 0.0,
+        "max_steps_per_turn": 6
+      },
+      "metric_list": [
+        {
+          "metric": "task_success",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "call_parsed",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "right_tool",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_valid",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "exec_ok",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "no_call_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_lang",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_judge",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "metadata": {
+        "version": 1.0,
+        "config_source": "eval\\tasks\\glossary_tools\\glossary_tools_miss.yaml"
+      },
+      "task": "glossary_tools_miss",
+      "task_alias": "miss",
+      "process_docs_filter": {
+        "subset": "miss"
+      },
+      "repeats": 1
+    },
+    "glossary_tools_multi_turn": {
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "c:\\Projects\\generate_tools_data\\data\\out\\glossary_eval.jsonl"
+        }
+      },
+      "test_split": "test",
+      "output_type": "multi_turn_tool_use",
+      "tool_registry": "c:\\Projects\\generate_tools_data\\eval\\registry_glossary.py",
+      "doc_to_text": "messages",
+      "doc_to_target": "reference",
+      "num_fewshot": 0,
+      "generation_kwargs": {
+        "temperature": 0.0,
+        "max_steps_per_turn": 6
+      },
+      "metric_list": [
+        {
+          "metric": "task_success",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "call_parsed",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "right_tool",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_valid",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "exec_ok",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "no_call_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_lang",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_judge",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "metadata": {
+        "version": 1.0,
+        "config_source": "eval\\tasks\\glossary_tools\\glossary_tools_multi_turn.yaml"
+      },
+      "task": "glossary_tools_multi_turn",
+      "task_alias": "multi_turn",
+      "process_docs_filter": {
+        "subset": "multi_turn"
+      },
+      "repeats": 1
+    },
+    "glossary_tools_no_call": {
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "c:\\Projects\\generate_tools_data\\data\\out\\glossary_eval.jsonl"
+        }
+      },
+      "test_split": "test",
+      "output_type": "multi_turn_tool_use",
+      "tool_registry": "c:\\Projects\\generate_tools_data\\eval\\registry_glossary.py",
+      "doc_to_text": "messages",
+      "doc_to_target": "reference",
+      "num_fewshot": 0,
+      "generation_kwargs": {
+        "temperature": 0.0,
+        "max_steps_per_turn": 6
+      },
+      "metric_list": [
+        {
+          "metric": "task_success",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "call_parsed",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "right_tool",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_valid",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "exec_ok",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "no_call_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_lang",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_judge",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "metadata": {
+        "version": 1.0,
+        "config_source": "eval\\tasks\\glossary_tools\\glossary_tools_no_call.yaml"
+      },
+      "task": "glossary_tools_no_call",
+      "task_alias": "no_call",
+      "process_docs_filter": {
+        "subset": "no_call"
+      },
+      "repeats": 1
+    },
+    "glossary_tools_parallel": {
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "c:\\Projects\\generate_tools_data\\data\\out\\glossary_eval.jsonl"
+        }
+      },
+      "test_split": "test",
+      "output_type": "multi_turn_tool_use",
+      "tool_registry": "c:\\Projects\\generate_tools_data\\eval\\registry_glossary.py",
+      "doc_to_text": "messages",
+      "doc_to_target": "reference",
+      "num_fewshot": 0,
+      "generation_kwargs": {
+        "temperature": 0.0,
+        "max_steps_per_turn": 6
+      },
+      "metric_list": [
+        {
+          "metric": "task_success",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "call_parsed",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "right_tool",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_valid",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "exec_ok",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "no_call_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_lang",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_judge",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "metadata": {
+        "version": 1.0,
+        "config_source": "eval\\tasks\\glossary_tools\\glossary_tools_parallel.yaml"
+      },
+      "task": "glossary_tools_parallel",
+      "task_alias": "parallel",
+      "process_docs_filter": {
+        "subset": "parallel"
+      },
+      "repeats": 1
+    },
+    "glossary_tools_retry": {
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "c:\\Projects\\generate_tools_data\\data\\out\\glossary_eval.jsonl"
+        }
+      },
+      "test_split": "test",
+      "output_type": "multi_turn_tool_use",
+      "tool_registry": "c:\\Projects\\generate_tools_data\\eval\\registry_glossary.py",
+      "doc_to_text": "messages",
+      "doc_to_target": "reference",
+      "num_fewshot": 0,
+      "generation_kwargs": {
+        "temperature": 0.0,
+        "max_steps_per_turn": 6
+      },
+      "metric_list": [
+        {
+          "metric": "task_success",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "call_parsed",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "right_tool",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_valid",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "exec_ok",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "no_call_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_lang",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_judge",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "metadata": {
+        "version": 1.0,
+        "config_source": "eval\\tasks\\glossary_tools\\glossary_tools_retry.yaml"
+      },
+      "task": "glossary_tools_retry",
+      "task_alias": "retry",
+      "process_docs_filter": {
+        "subset": "retry"
+      },
+      "repeats": 1
+    },
+    "glossary_tools_translate": {
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "c:\\Projects\\generate_tools_data\\data\\out\\glossary_eval.jsonl"
+        }
+      },
+      "test_split": "test",
+      "output_type": "multi_turn_tool_use",
+      "tool_registry": "c:\\Projects\\generate_tools_data\\eval\\registry_glossary.py",
+      "doc_to_text": "messages",
+      "doc_to_target": "reference",
+      "num_fewshot": 0,
+      "generation_kwargs": {
+        "temperature": 0.0,
+        "max_steps_per_turn": 6
+      },
+      "metric_list": [
+        {
+          "metric": "task_success",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "call_parsed",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "right_tool",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_valid",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "args_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "exec_ok",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "no_call_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_lang",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "answer_judge",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "metadata": {
+        "version": 1.0,
+        "config_source": "eval\\tasks\\glossary_tools\\glossary_tools_translate.yaml"
+      },
+      "task": "glossary_tools_translate",
+      "task_alias": "translate",
+      "process_docs_filter": {
+        "subset": "translate"
+      },
+      "repeats": 1
+    }
+  },
+  "versions": {
+    "glossary_tools": "1.0",
+    "glossary_tools_hit_single": 1.0,
+    "glossary_tools_internal_hit": 1.0,
+    "glossary_tools_list_domain": 1.0,
+    "glossary_tools_miss": 1.0,
+    "glossary_tools_multi_turn": 1.0,
+    "glossary_tools_no_call": 1.0,
+    "glossary_tools_parallel": 1.0,
+    "glossary_tools_retry": 1.0,
+    "glossary_tools_translate": 1.0
+  },
+  "n-shot": {
+    "glossary_tools": 0,
+    "glossary_tools_hit_single": 0,
+    "glossary_tools_internal_hit": 0,
+    "glossary_tools_list_domain": 0,
+    "glossary_tools_miss": 0,
+    "glossary_tools_multi_turn": 0,
+    "glossary_tools_no_call": 0,
+    "glossary_tools_parallel": 0,
+    "glossary_tools_retry": 0,
+    "glossary_tools_translate": 0
+  },
+  "higher_is_better": {
+    "glossary_tools": {
+      "task_success": true,
+      "call_parsed": true,
+      "right_tool": true,
+      "args_valid": true,
+      "args_match": true,
+      "exec_ok": true,
+      "no_call_correct": true,
+      "answer_lang": true,
+      "answer_judge": true
+    },
+    "glossary_tools_hit_single": {
+      "task_success": true,
+      "call_parsed": true,
+      "right_tool": true,
+      "args_valid": true,
+      "args_match": true,
+      "exec_ok": true,
+      "no_call_correct": true,
+      "answer_lang": true,
+      "answer_judge": true
+    },
+    "glossary_tools_internal_hit": {
+      "task_success": true,
+      "call_parsed": true,
+      "right_tool": true,
+      "args_valid": true,
+      "args_match": true,
+      "exec_ok": true,
+      "no_call_correct": true,
+      "answer_lang": true,
+      "answer_judge": true
+    },
+    "glossary_tools_list_domain": {
+      "task_success": true,
+      "call_parsed": true,
+      "right_tool": true,
+      "args_valid": true,
+      "args_match": true,
+      "exec_ok": true,
+      "no_call_correct": true,
+      "answer_lang": true,
+      "answer_judge": true
+    },
+    "glossary_tools_miss": {
+      "task_success": true,
+      "call_parsed": true,
+      "right_tool": true,
+      "args_valid": true,
+      "args_match": true,
+      "exec_ok": true,
+      "no_call_correct": true,
+      "answer_lang": true,
+      "answer_judge": true
+    },
+    "glossary_tools_multi_turn": {
+      "task_success": true,
+      "call_parsed": true,
+      "right_tool": true,
+      "args_valid": true,
+      "args_match": true,
+      "exec_ok": true,
+      "no_call_correct": true,
+      "answer_lang": true,
+      "answer_judge": true
+    },
+    "glossary_tools_no_call": {
+      "task_success": true,
+      "call_parsed": true,
+      "right_tool": true,
+      "args_valid": true,
+      "args_match": true,
+      "exec_ok": true,
+      "no_call_correct": true,
+      "answer_lang": true,
+      "answer_judge": true
+    },
+    "glossary_tools_parallel": {
+      "task_success": true,
+      "call_parsed": true,
+      "right_tool": true,
+      "args_valid": true,
+      "args_match": true,
+      "exec_ok": true,
+      "no_call_correct": true,
+      "answer_lang": true,
+      "answer_judge": true
+    },
+    "glossary_tools_retry": {
+      "task_success": true,
+      "call_parsed": true,
+      "right_tool": true,
+      "args_valid": true,
+      "args_match": true,
+      "exec_ok": true,
+      "no_call_correct": true,
+      "answer_lang": true,
+      "answer_judge": true
+    },
+    "glossary_tools_translate": {
+      "task_success": true,
+      "call_parsed": true,
+      "right_tool": true,
+      "args_valid": true,
+      "args_match": true,
+      "exec_ok": true,
+      "no_call_correct": true,
+      "answer_lang": true,
+      "answer_judge": true
+    }
+  },
+  "n-samples": {
+    "glossary_tools_hit_single": {
+      "original": 59,
+      "effective": 59
+    },
+    "glossary_tools_internal_hit": {
+      "original": 36,
+      "effective": 36
+    },
+    "glossary_tools_parallel": {
+      "original": 44,
+      "effective": 44
+    },
+    "glossary_tools_miss": {
+      "original": 40,
+      "effective": 40
+    },
+    "glossary_tools_retry": {
+      "original": 17,
+      "effective": 17
+    },
+    "glossary_tools_translate": {
+      "original": 21,
+      "effective": 21
+    },
+    "glossary_tools_multi_turn": {
+      "original": 44,
+      "effective": 44
+    },
+    "glossary_tools_no_call": {
+      "original": 29,
+      "effective": 29
+    },
+    "glossary_tools_list_domain": {
+      "original": 10,
+      "effective": 10
+    }
+  },
+  "config": {
+    "model": "reference",
+    "model_args": "",
+    "batch_size": 1,
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": null,
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234,
+    "tool_mode": "cached",
+    "judge_args": null
+  },
+  "git_hash": null,
+  "date": 1796824156.7581315,
+  "pretty_env_info": "N/A (multi-turn tool-use runner, eval/lm_format.py)",
+  "transformers_version": "N/A",
+  "lm_eval_version": "N/A",
+  "upper_git_hash": null,
+  "task_hashes": {
+    "glossary_tools_hit_single": "ae26bd0ec1286db2ac2b71ff505186dbfe38b11a2767bd7fa302b72b7e18b710",
+    "glossary_tools_internal_hit": "630b787a221eba3c641e31a1818dba4e60ae28918ffdbc0c4552e1d1f34cdf87",
+    "glossary_tools_parallel": "7bcbd60d7c5198ace70c1360905a42e59740d23be8917a98f18a215d26d9bab7",
+    "glossary_tools_miss": "5842b6bd0cbb463123f6e9d2b87bcdd5f9dcc4f6c2c454d9ec91e4b111e3a06d",
+    "glossary_tools_retry": "e3f30688abecb7028e3978ee9456b1bc2c73dac24f3214fbf585eb3369533a33",
+    "glossary_tools_translate": "4ce9dde7447862b10cfd70cf1d0222e61546d729da515525b8183abf5d89543a",
+    "glossary_tools_multi_turn": "d5bb28721a0079110db8c50c0f978970db58ba6979ed0de5429a0ab0a9e5bd9e",
+    "glossary_tools_no_call": "3f7289cea2acabb975f97c5d73e9cd6c7ab8316f03d03b502b428a0485f8811f",
+    "glossary_tools_list_domain": "9548898382f8bc43fea30c2fb1260e735b5454b847115ef4df769e964518ddb6"
+  },
+  "model_source": "reference",
+  "model_name": "reference",
+  "model_name_sanitized": "reference",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": null,
+  "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and message.content is string and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if message.content is string %}\n        {%- set content = message.content %}\n    {%- else %}\n        {%- set content = '' %}\n    {%- endif %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is string %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in content %}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n                {%- set content = content.split('</think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}",
+  "chat_template_sha": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "total_evaluation_time_seconds": "0.7566861000013887"
+}

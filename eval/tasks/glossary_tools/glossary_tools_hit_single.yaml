@@ -1,0 +1,5 @@
+include: _default_template_yaml
+task: glossary_tools_hit_single
+task_alias: hit_single
+process_docs_filter:
+  subset: hit_single

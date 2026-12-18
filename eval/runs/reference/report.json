@@ -1,0 +1,73 @@
+{
+ "tasks": 300,
+ "turns": 330,
+ "call_turns": 281,
+ "no_call_turns": 49,
+ "called": 1.0,
+ "text_call_not_parsed": 0.0,
+ "right_tool": 1.0,
+ "args_valid": 1.0,
+ "calls_match": 1.0,
+ "exec_ok": 1.0,
+ "no_call_ok": 1.0,
+ "answered": 1.0,
+ "lang_ok": 1.0,
+ "judge_correct": null,
+ "calls_per_call_turn": 1.847,
+ "expected_calls_per_call_turn": 1.847,
+ "task_success": 1.0,
+ "by_subset": {
+  "chain": {
+   "tasks": 48,
+   "task_success": 1.0
+  },
+  "exact_reform": {
+   "tasks": 19,
+   "task_success": 1.0
+  },
+  "general_search": {
+   "tasks": 36,
+   "task_success": 1.0
+  },
+  "hit_single": {
+   "tasks": 31,
+   "task_success": 1.0
+  },
+  "internal_hit": {
+   "tasks": 27,
+   "task_success": 1.0
+  },
+  "list_domain": {
+   "tasks": 11,
+   "task_success": 1.0
+  },
+  "miss": {
+   "tasks": 30,
+   "task_success": 1.0
+  },
+  "multi_turn": {
+   "tasks": 30,
+   "task_success": 1.0
+  },
+  "no_call": {
+   "tasks": 22,
+   "task_success": 1.0
+  },
+  "parallel": {
+   "tasks": 22,
+   "task_success": 1.0
+  },
+  "retry": {
+   "tasks": 9,
+   "task_success": 1.0
+  },
+  "translate": {
+   "tasks": 15,
+   "task_success": 1.0
+  }
+ },
+ "model": "reference",
+ "tasks_file": "../data/out/glossary_eval.jsonl",
+ "tool_mode": "live",
+ "failed_tasks": 0
+}

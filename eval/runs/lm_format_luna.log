@@ -1,0 +1,35 @@
+glossary_tools_hit_single: 4 docs, task_success=1.0
+glossary_tools_internal_hit: 4 docs, task_success=1.0
+glossary_tools_parallel: 4 docs, task_success=0.5
+glossary_tools_miss doc 2 skipped: HTTP 400: {
+  "error": {
+    "message": "Invalid 'tools[1].function.name': string does not match pattern. Expected a string that matches the pattern '^[a-zA-Z0-9_-]+$'.",
+    "type": "invalid_request_error",
+    "param": "tools[1].function.name",
+    "code": "invalid_value"
+  }
+}
+glossary_tools_miss: 3 docs, task_success=0.0
+glossary_tools_retry doc 1 skipped: HTTP 400: {
+  "error": {
+    "message": "Invalid 'tools[4].function.name': string does not match pattern. Expected a string that matches the pattern '^[a-zA-Z0-9_-]+$'.",
+    "type": "invalid_request_error",
+    "param": "tools[4].function.name",
+    "code": "invalid_value"
+  }
+}
+glossary_tools_retry: 3 docs, task_success=0.6666666666666666
+glossary_tools_translate: 4 docs, task_success=1.0
+glossary_tools_multi_turn: 4 docs, task_success=0.5
+glossary_tools_no_call: 4 docs, task_success=0.75
+glossary_tools_list_domain: 4 docs, task_success=1.0
+eval/runs/lm_format_luna\gpt-6-luna\results_2026-12-09T15-51-07.732103.json
+eval/runs/lm_format_luna\gpt-6-luna\samples_glossary_tools_hit_single_2026-12-09T15-51-07.732103.jsonl
+eval/runs/lm_format_luna\gpt-6-luna\samples_glossary_tools_internal_hit_2026-12-09T15-51-07.732103.jsonl
+eval/runs/lm_format_luna\gpt-6-luna\samples_glossary_tools_parallel_2026-12-09T15-51-07.732103.jsonl
+eval/runs/lm_format_luna\gpt-6-luna\samples_glossary_tools_miss_2026-12-09T15-51-07.732103.jsonl
+eval/runs/lm_format_luna\gpt-6-luna\samples_glossary_tools_retry_2026-12-09T15-51-07.732103.jsonl
+eval/runs/lm_format_luna\gpt-6-luna\samples_glossary_tools_translate_2026-12-09T15-51-07.732103.jsonl
+eval/runs/lm_format_luna\gpt-6-luna\samples_glossary_tools_multi_turn_2026-12-09T15-51-07.732103.jsonl
+eval/runs/lm_format_luna\gpt-6-luna\samples_glossary_tools_no_call_2026-12-09T15-51-07.732103.jsonl
+eval/runs/lm_format_luna\gpt-6-luna\samples_glossary_tools_list_domain_2026-12-09T15-51-07.732103.jsonl

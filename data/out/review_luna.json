@@ -1,0 +1,126 @@
+{
+ "model": "gpt-6-luna",
+ "usage": {
+  "prompt_tokens": 13079,
+  "completion_tokens": 8410,
+  "total_tokens": 21489
+ },
+ "issues": {
+  "templates-he": [],
+  "templates-en": [
+   {
+    "key": "CALLED.en",
+    "original": "{lang_cap} it is called \"{x}\".",
+    "problem": "{lang_cap} is not a defined placeholder; the declared {lang} placeholder can be used naturally at the end instead.",
+    "fix": "It's called \"{x}\" {lang}."
+   },
+   {
+    "key": "TRANSLATED.en.0",
+    "original": "{lang_cap} it's \"{x}\" ({d}).",
+    "problem": "{lang_cap} is not a defined placeholder; use the declared {lang} placeholder instead.",
+    "fix": "It's \"{x}\" {lang} ({d})."
+   },
+   {
+    "key": "TRANSLATED.en.1",
+    "original": "The term {lang} is \"{x}\".",
+    "problem": "With {lang} filled as “in Hebrew,” the phrase “the term in Hebrew” is awkward here; it needs “for it.”",
+    "fix": "The term for it {lang} is \"{x}\"."
+   }
+  ],
+  "glossary-he": [
+   {
+    "key": "legal-guarantee.variant.he.1",
+    "original": "ערבות בנקאית",
+    "problem": "A bank guarantee is a specific type of guarantee, not an alternative form of the general concept.",
+    "fix": "ערבות"
+   },
+   {
+    "key": "hr-severance.definition.he",
+    "original": "תשלום שמעסיק משלם לעובד בעת סיום העסקה בנסיבות שקובע החוק, בדרך כלל לפי שכר וותק.",
+    "problem": "The standard spelling is ותק, not וותק.",
+    "fix": "תשלום שמעסיק משלם לעובד בעת סיום העסקה בנסיבות שקובע החוק, בדרך כלל לפי שכר וותק."
+   },
+   {
+    "key": "hr-severance.variant.he.0",
+    "original": "פיצויים",
+    "problem": "This is a broader term for compensation and does not specifically mean severance pay.",
+    "fix": "פיצויי פיטורין"
+   },
+   {
+    "key": "int-form-7.definition.he",
+    "original": "הטופס הפנימי להחזרת ציוד למחסן. יש למלא אותו ולצרף את מספר הנכס לפני העזיבה או ההעברה למחלקה אחרת.",
+    "problem": "The definition says to attach the asset number, rather than enter it on the form.",
+    "fix": "הטופס הפנימי להחזרת ציוד למחסן. יש למלא בו את מספר הנכס לפני העזיבה או ההעברה למחלקה אחרת."
+   },
+   {
+    "key": "int-quiet-window.definition.he",
+    "original": "תקופה שבה אסור לבצע הטמעות לסביבת הייצור, בדרך כלל השבוע שלפני סגירת רבעון. חריגה מחייבת אישור מנהל התפעול.",
+    "problem": "הטמעות is an unnatural and potentially misleading term here for production deployments.",
+    "fix": "תקופה שבה אסור לבצע פריסות בסביבת הייצור, בדרך כלל השבוע שלפני סגירת רבעון. חריגה מחייבת אישור מנהל התפעול."
+   },
+   {
+    "key": "int-tps.definition.he",
+    "original": "ראשי תיבות של \"תוכנית פריסה שנתית\": המסמך שבו כל מחלקה מפרטת אילו מערכות תעלה לאוויר במהלך השנה ובאיזה רבעון.",
+    "problem": "תעלה is singular, but מערכות is plural.",
+    "fix": "ראשי תיבות של \"תוכנית פריסה שנתית\": המסמך שבו כל מחלקה מפרטת אילו מערכות יעלו לאוויר במהלך השנה ובאיזה רבעון."
+   }
+  ],
+  "templates-ar": [],
+  "glossary-ar": [
+   {
+    "key": "it-firewall.definition.ar",
+    "original": "مكوّن برمجي أو مادي يرشّح حركة الشبكة وفق قواعد محددة ويمنع الوصول غير المصرح به.",
+    "problem": "مادي means “material/physical” rather than clearly conveying a hardware component, making the software-or-hardware contrast unnatural.",
+    "fix": "مكوّن برمجي أو جهاز يرشّح حركة الشبكة وفق قواعد محددة ويمنع الوصول غير المصرح به."
+   },
+   {
+    "key": "it-cache.variant.ar.1",
+    "original": "ذاكرة مؤقتة",
+    "problem": "This means temporary memory in general and does not specifically identify a cache.",
+    "fix": "ذاكرة التخزين المؤقت"
+   },
+   {
+    "key": "med-vaccine.variant.ar.1",
+    "original": "تطعيم",
+    "problem": "This usually means vaccination, the act of administering a vaccine, rather than the vaccine itself.",
+    "fix": "لقاح"
+   },
+   {
+    "key": "hr-notice.term.ar",
+    "original": "الإشعار المسبق",
+    "problem": "This means advance notice, not the notice period.",
+    "fix": "فترة الإشعار"
+   },
+   {
+    "key": "hr-notice.variant.ar.0",
+    "original": "إشعار مسبق",
+    "problem": "This means advance notice, not the notice period.",
+    "fix": "فترة الإشعار"
+   },
+   {
+    "key": "int-green-file.definition.ar",
+    "original": "حزمة الاستقبال للموظفين الجدد، وتشمل نماذج التوظيف وتعليمات الأمان وطلب الحصول على الحاسوب. يجب إعادتها موقّعة خلال أسبوع.",
+    "problem": "الأمان is security rather than workplace safety, and الحاسوب does not specify the laptop requested.",
+    "fix": "حزمة تهيئة الموظفين الجدد، وتشمل نماذج التوظيف وتعليمات السلامة وطلب حاسوب محمول. يجب إعادتها موقّعة خلال أسبوع."
+   },
+   {
+    "key": "int-zero-point.definition.ar",
+    "original": "الاجتماع الأسبوعي صباح كل أحد لمراجعة الأعطال التي وقعت في الأسبوع الماضي وتحديد المسؤول عن متابعة كل منها.",
+    "problem": "الأعطال means malfunctions or breakdowns, which is narrower than incidents.",
+    "fix": "الاجتماع الأسبوعي صباح كل أحد لمراجعة الحوادث التي وقعت في الأسبوع الماضي وتحديد المسؤول عن متابعة كل منها."
+   },
+   {
+    "key": "int-transit-card.term.ar",
+    "original": "بطاقة العبور",
+    "problem": "This can be understood as a public-transport card rather than a visitor access badge.",
+    "fix": "بطاقة دخول مؤقتة"
+   },
+   {
+    "key": "int-transit-card.variant.ar.0",
+    "original": "بطاقة عبور",
+    "problem": "This can be understood as a public-transport card rather than a visitor access badge.",
+    "fix": "بطاقة دخول مؤقتة"
+   }
+  ]
+ }
+}

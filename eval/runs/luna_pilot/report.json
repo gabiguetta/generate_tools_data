@@ -1,0 +1,61 @@
+{
+ "tasks": 77,
+ "turns": 87,
+ "call_turns": 75,
+ "no_call_turns": 12,
+ "called": 0.9867,
+ "text_call_not_parsed": 0.0,
+ "right_tool": 0.9333,
+ "args_valid": 0.9867,
+ "calls_match": 0.9333,
+ "exec_ok": 0.9867,
+ "no_call_ok": 0.9167,
+ "answered": 1.0,
+ "lang_ok": 1.0,
+ "judge_correct": 0.7931,
+ "calls_per_call_turn": 1.347,
+ "expected_calls_per_call_turn": 1.36,
+ "task_success": 0.7273,
+ "by_subset": {
+  "hit_single": {
+   "tasks": 13,
+   "task_success": 0.9231
+  },
+  "internal_hit": {
+   "tasks": 10,
+   "task_success": 1.0
+  },
+  "list_domain": {
+   "tasks": 1,
+   "task_success": 1.0
+  },
+  "miss": {
+   "tasks": 14,
+   "task_success": 0.2143
+  },
+  "multi_turn": {
+   "tasks": 10,
+   "task_success": 0.6
+  },
+  "no_call": {
+   "tasks": 6,
+   "task_success": 0.8333
+  },
+  "parallel": {
+   "tasks": 16,
+   "task_success": 0.9375
+  },
+  "retry": {
+   "tasks": 4,
+   "task_success": 0.25
+  },
+  "translate": {
+   "tasks": 3,
+   "task_success": 1.0
+  }
+ },
+ "model": "gpt-6-luna",
+ "tasks_file": "../data/out/glossary_eval.jsonl",
+ "tool_mode": "cached",
+ "failed_tasks": 3
+}

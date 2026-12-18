@@ -1,0 +1,47 @@
+# Shared config for the glossary tool-use tasks. Same keys as an lm_eval task YAML where they
+# mean the same thing; output_type, tool_registry, process_docs_filter and max_steps_per_turn are
+# specific to the tool-use runner (eval/lm_format.py), because lm_eval itself has no multi-turn
+# tool-calling output type.
+dataset_path: json
+dataset_kwargs:
+  data_files:
+    test: ../../../data/out/glossary_eval.jsonl   # relative to this file
+test_split: test
+output_type: multi_turn_tool_use
+tool_registry: ../../registry_glossary.py         # resolve(spec) -> callable, see eval/registry_glossary.py
+doc_to_text: messages      # the user turns are replayed from the doc's messages
+doc_to_target: reference   # expected tool calls and reference answer per user turn
+num_fewshot: 0
+generation_kwargs:
+  temperature: 0.0
+  max_steps_per_turn: 10
+metric_list:
+  - metric: task_success
+    aggregation: mean
+    higher_is_better: true
+  - metric: call_parsed
+    aggregation: mean
+    higher_is_better: true
+  - metric: right_tool
+    aggregation: mean
+    higher_is_better: true
+  - metric: args_valid
+    aggregation: mean
+    higher_is_better: true
+  - metric: args_match
+    aggregation: mean
+    higher_is_better: true
+  - metric: exec_ok
+    aggregation: mean
+    higher_is_better: true
+  - metric: no_call_correct
+    aggregation: mean
+    higher_is_better: true
+  - metric: answer_lang
+    aggregation: mean
+    higher_is_better: true
+  - metric: answer_judge
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

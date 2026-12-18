@@ -1,0 +1,188 @@
+{
+ "model": "gpt-6-luna",
+ "usage": {
+  "prompt_tokens": 20151,
+  "completion_tokens": 11812,
+  "total_tokens": 31963
+ },
+ "issues": {
+  "templates-he": [
+   {
+    "key": "NO_CALL_FIXED.he.9.1",
+    "original": "\"הישיבה של יום שלישי בבוקר מבוטלת.\"",
+    "problem": "“מבוטלת” implies the meeting is canceled, while the original only says it will not take place at the scheduled time.",
+    "fix": "\"הישיבה שתוכננה ליום שלישי בבוקר לא תתקיים.\""
+   }
+  ],
+  "templates-en": [
+   {
+    "key": "CHAIN_GENERIC.en",
+    "original": "What is \"{x}\", and what should I know about what its definition refers to?",
+    "problem": "The second clause is awkward and unclear.",
+    "fix": "What is \"{x}\", and what does its definition refer to?"
+   },
+   {
+    "key": "NO_CALL_FIXED.en.2.1",
+    "original": "\"הפגישה נדחתה למחר\"",
+    "problem": "נדחתה means postponed; it does not generally convey that the meeting was rescheduled to tomorrow.",
+    "fix": "\"הפגישה הועברה למחר\""
+   },
+   {
+    "key": "NO_CALL_FIXED.en.6.1",
+    "original": "\"Tuesday morning's meeting is cancelled.\"",
+    "problem": "The source only says the meeting will not take place at its scheduled time; it may be rescheduled rather than cancelled.",
+    "fix": "\"The Tuesday morning meeting won't take place as scheduled.\""
+   },
+   {
+    "key": "LIST_INTRO.en",
+    "original": "These are the {d} terms in the glossary:",
+    "problem": "With domains such as “legal” or “medical,” this phrasing is unnatural (“the legal terms in the glossary” would be needed).",
+    "fix": "These are the glossary terms in the {d} domain:"
+   }
+  ],
+  "templates-ar": [
+   {
+    "key": "HIT.ar.1",
+    "original": "وفقاً لقاموس المصطلحات، \"{t}\" تعني: {def}",
+    "problem": "The feminine verb تعني disagrees with the masculine noun مصطلح.",
+    "fix": "وفقاً لقاموس المصطلحات، مصطلح \"{t}\" يعني: {def}"
+   },
+   {
+    "key": "MISS_SHORT_ALT.ar",
+    "original": "غير موجود في القاموس (ولا \"{alt}\").",
+    "problem": "The parenthetical is an awkward ellipsis; it is unclear what is meant to be absent from the dictionary.",
+    "fix": "غير موجود في القاموس (ولا بصيغة \"{alt}\")."
+   },
+   {
+    "key": "CHAIN_NOTE.ar.1",
+    "original": "وجدت أن \"{x}\" مرتبط بـ\"{y}\". الناقص: ما يقوله القاموس عن \"{y}\".",
+    "problem": "مرتبط is masculine, but the quoted term may be feminine. Explicitly identify it as a term to keep agreement consistent.",
+    "fix": "وجدت أن المصطلح \"{x}\" مرتبط بالمصطلح \"{y}\". الناقص: ما يقوله القاموس عن \"{y}\"."
+   },
+   {
+    "key": "MISS_FALLBACK_ALT.ar.1",
+    "original": "مصطلح \"{t}\" غير موجود في القاموس (بحثت أيضاً عن \"{alt}\"). معناه العام المتعارف عليه (وليس تعريفاً رسمياً من القاموس): {g} إذا كان يُستخدم لديكم بمعنى آخر، فمن الأفضل التحقق مع المسؤولين عن القاموس.",
+    "problem": "The clause beginning إذا كان is joined directly to the definition, making the sentence run together.",
+    "fix": "مصطلح \"{t}\" غير موجود في القاموس (بحثت أيضاً عن \"{alt}\"). معناه العام المتعارف عليه (وليس تعريفاً رسمياً من القاموس): {g}. أما إذا كان يُستخدم لديكم بمعنى آخر، فمن الأفضل التحقق مع المسؤولين عن القاموس."
+   }
+  ],
+  "glossary-he": [
+   {
+    "key": "fin-hedging.definition.he",
+    "original": "פעולה פיננסית שנועדה לצמצם סיכון, למשל מפני שינויים בשער מטבע או במחיר סחורה, על ידי פוזיציה נגדית.",
+    "problem": "The phrasing “על ידי פוזיציה” is unnatural; a position is taken or held.",
+    "fix": "פעולה פיננסית שנועדה לצמצם סיכון, למשל מפני שינויים בשער מטבע או במחיר סחורה, באמצעות נקיטת פוזיציה נגדית."
+   },
+   {
+    "key": "legal-nda.definition.he",
+    "original": "חוזה שבו הצדדים מתחייבים שלא לגלות מידע סודי שנמסר להם לצד שלישי.",
+    "problem": "The ending is ungrammatical and can suggest the information was given to a third party.",
+    "fix": "חוזה שבו הצדדים מתחייבים שלא לחשוף בפני צדדים שלישיים מידע סודי שקיבלו."
+   },
+   {
+    "key": "hr-severance.variant.he.0",
+    "original": "פיצויים",
+    "problem": "This is a broad term for compensation or damages, not specifically severance pay.",
+    "fix": "פיצויי פיטורין"
+   },
+   {
+    "key": "int-tps.definition.he",
+    "original": "ראשי תיבות של \"תוכנית פריסה שנתית\": המסמך שבו כל מחלקה מפרטת אילו מערכות תעלה לאוויר במהלך השנה ובאיזה רבעון.",
+    "problem": "“מערכות” is plural, so the verb must be plural too.",
+    "fix": "ראשי תיבות של \"תוכנית פריסה שנתית\": המסמך שבו כל מחלקה מפרטת אילו מערכות יעלו לאוויר במהלך השנה ובאיזה רבעון."
+   },
+   {
+    "key": "int-leak.definition.he",
+    "original": "נוהל לטיפול בחשד לדליפת מידע. העובד שגילה את החשד מנתק את המחשב מהרשת וממלא \"טופס 22\".",
+    "problem": "“גילה את החשד” is unnatural; a person identifies or discovers a suspected leak, not the suspicion itself.",
+    "fix": "נוהל לטיפול בחשד לדליפת מידע. העובד שזיהה חשד לדליפת מידע מנתק את המחשב מהרשת וממלא \"טופס 22\"."
+   }
+  ],
+  "glossary-ar": [
+   {
+    "key": "it-cache.variant.ar.1",
+    "original": "ذاكرة مؤقتة",
+    "problem": "This means “temporary memory” broadly, not specifically a cache.",
+    "fix": "ذاكرة التخزين المؤقت"
+   },
+   {
+    "key": "med-vaccine.definition.ar",
+    "original": "مستحضر يحفّز الجهاز المناعي على تكوين حماية من مرض معيّن دون أن يسبب المرض نفسه.",
+    "problem": "“تكوين حماية” is an unnatural collocation in Arabic.",
+    "fix": "مستحضر يحفّز الجهاز المناعي على تكوين مناعة ضد مرض معيّن دون أن يسبب المرض نفسه."
+   },
+   {
+    "key": "int-transit-card.term.ar",
+    "original": "بطاقة العبور",
+    "problem": "This usually suggests a transit or public-transport card, not a temporary access badge.",
+    "fix": "بطاقة دخول مؤقتة"
+   },
+   {
+    "key": "int-transit-card.variant.ar.0",
+    "original": "بطاقة عبور",
+    "problem": "This usually suggests a transit or public-transport card, not a temporary access badge.",
+    "fix": "بطاقة دخول مؤقتة"
+   },
+   {
+    "key": "int-yellow-track-ar.definition.ar",
+    "original": "مسار شراء للمشتريات بين 5,000 و50,000 شيكل. يتطلب ثلاثة عروض أسعار، وإذا لم يُختر أرخص مورّد فيجب الحصول على موافقة \"لجنة الثلاثاء\".",
+    "problem": "“مسار شراء للمشتريات” is redundant and awkward.",
+    "fix": "مسار للمشتريات التي تتراوح قيمتها بين 5,000 و50,000 شيكل. يتطلب ثلاثة عروض أسعار، وإذا لم يُختر أرخص مورّد فيجب الحصول على موافقة \"لجنة الثلاثاء\"."
+   },
+   {
+    "key": "int-leak-ar.term.ar",
+    "original": "إجراء التسريب",
+    "problem": "This sounds like a procedure belonging to a leak; it is not a natural name for a procedure for handling one.",
+    "fix": "إجراء التعامل مع التسريب"
+   },
+   {
+    "key": "int-leak-ar.variant.ar.0",
+    "original": "إجراء تسريب",
+    "problem": "This sounds like a procedure belonging to a leak; it is not a natural name for a procedure for handling one.",
+    "fix": "إجراء التعامل مع التسريب"
+   },
+   {
+    "key": "int-leak-ar.definition.ar",
+    "original": "إجراء التعامل مع الاشتباه في تسريب معلومات. يفصل الموظف الذي اكتشف الاشتباه حاسوبه عن الشبكة ويعبّئ \"النموذج 22\".",
+    "problem": "“الموظف الذي اكتشف الاشتباه” is unnatural; the employee should be described as suspecting a leak or discovering one.",
+    "fix": "إجراء التعامل مع الاشتباه في تسريب معلومات. على الموظف الذي اشتبه بحدوث تسريب أن يفصل حاسوبه عن الشبكة ويعبّئ \"النموذج 22\"."
+   },
+   {
+    "key": "int-flex-day-ar.term.ar",
+    "original": "يوم المرونة",
+    "problem": "This is an unnatural label for a workday with flexible work-from-home arrangements.",
+    "fix": "يوم العمل المرن"
+   },
+   {
+    "key": "int-flex-day-ar.variant.ar.0",
+    "original": "يوم مرونة",
+    "problem": "This is an unnatural label for a workday with flexible work-from-home arrangements.",
+    "fix": "يوم عمل مرن"
+   },
+   {
+    "key": "int-outage-ar.term.ar",
+    "original": "إجراء التعطّل",
+    "problem": "This is an awkward, vague label for a procedure for a service outage.",
+    "fix": "إجراء التعامل مع انقطاع الخدمة"
+   },
+   {
+    "key": "int-outage-ar.variant.ar.0",
+    "original": "إجراء تعطل",
+    "problem": "This is an awkward, vague label for a procedure for a service outage.",
+    "fix": "إجراء التعامل مع انقطاع الخدمة"
+   },
+   {
+    "key": "int-outage-ar.variant.ar.1",
+    "original": "إجراء التعطل",
+    "problem": "This is an awkward, vague label for a procedure for a service outage.",
+    "fix": "إجراء التعامل مع انقطاع الخدمة"
+   },
+   {
+    "key": "int-outage-ar.definition.ar",
+    "original": "إجراء معالجة عطل يوقف خدمة العملاء. يجب إبلاغ \"فريق المناوبة\" فوراً وفتح بلاغ في نظام الطلبات.",
+    "problem": "“خدمة العملاء” can mean the customer-service department, and “بلاغ في نظام الطلبات” is an awkward rendering of opening a ticket.",
+    "fix": "إجراء التعامل مع عطل يؤدي إلى توقف خدمة مقدمة للعملاء. يجب إبلاغ \"فريق المناوبة\" فوراً وفتح تذكرة."
+   }
+  ]
+ }
+}

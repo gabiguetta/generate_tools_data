@@ -1,0 +1,5 @@
+include: _default_template_yaml
+task: glossary_tools_multi_turn
+task_alias: multi_turn
+process_docs_filter:
+  subset: multi_turn

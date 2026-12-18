@@ -1,0 +1,22 @@
+{
+  "kept": 117631,
+  "dropped": 1656,
+  "drop_reasons": {
+    "tool_call_bad_json_args": 880,
+    "tool_call_unknown_name": 764,
+    "template_tags_in_content": 10,
+    "does_not_end_with_answer": 2
+  },
+  "subsets": {
+    "single-turn-original": 28001,
+    "single-turn-diversify": 15620,
+    "irrelevant": 39998,
+    "multi-turn": 34012
+  },
+  "shapes": {
+    "parallel": 21376,
+    "multi_step": 25082,
+    "single_call": 31175,
+    "no_call": 39998
+  }
+}

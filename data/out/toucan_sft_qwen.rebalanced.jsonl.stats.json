@@ -1,0 +1,9 @@
+{
+  "in_rows": 117631,
+  "in_no_call": 39998,
+  "keep_no_call_prob": 0.2157,
+  "out_rows": 86227,
+  "out_no_call": 8594,
+  "search_prompt_added": 15727,
+  "out_no_call_share": 0.0997
+}

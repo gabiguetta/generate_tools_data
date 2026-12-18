@@ -1,0 +1,5 @@
+include: _default_template_yaml
+task: glossary_tools_retry
+task_alias: retry
+process_docs_filter:
+  subset: retry

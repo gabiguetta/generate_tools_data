@@ -1,0 +1,17 @@
+# Secrets
+.openai_key
+*.key
+
+# Python
+__pycache__/
+
+# Over GitHub's 100 MB file limit: copy these to the air-gapped machine directly (see AIRGAP_README.md)
+data/raw/toucan/
+data/out/toucan_sft_qwen.jsonl
+data/out/toucan_sft_qwen.rebalanced.jsonl
+
+# Internal slide deck, kept out of the public repository
+tools.html
+
+# Default eval tool cache (rebuilt on every run)
+eval/tool_cache.jsonl

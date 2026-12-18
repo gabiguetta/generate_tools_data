@@ -1,0 +1,1320 @@
+[
+ {
+  "id": "fin-compound-interest",
+  "domain": "finance",
+  "internal": false,
+  "term": {
+   "he": "ריבית דריבית",
+   "ar": "الفائدة المركبة",
+   "en": "compound interest"
+  },
+  "variants": {
+   "he": [
+    "הריבית דריבית"
+   ],
+   "ar": [
+    "فائدة مركبة"
+   ]
+  },
+  "definition": {
+   "he": "ריבית המחושבת גם על הקרן וגם על הריבית שנצברה בתקופות קודמות, כך שהחוב או החיסכון גדלים בקצב מואץ.",
+   "ar": "فائدة تُحسب على أصل المبلغ وعلى الفوائد المتراكمة من الفترات السابقة، فينمو الدين أو الادخار بوتيرة متسارعة.",
+   "en": "Interest calculated on both the principal and the interest accumulated in earlier periods, so a debt or saving grows at an accelerating rate."
+  }
+ },
+ {
+  "id": "fin-liquidity",
+  "domain": "finance",
+  "internal": false,
+  "term": {
+   "he": "נזילות",
+   "ar": "السيولة",
+   "en": "liquidity"
+  },
+  "variants": {
+   "he": [
+    "הנזילות"
+   ],
+   "ar": [
+    "سيولة"
+   ]
+  },
+  "definition": {
+   "he": "היכולת להמיר נכס למזומן במהירות ובלי לאבד הרבה מערכו, או היכולת של גוף לעמוד בהתחייבויותיו לטווח קצר.",
+   "ar": "القدرة على تحويل أصل إلى نقد بسرعة ودون خسارة كبيرة في قيمته، أو قدرة الجهة على الوفاء بالتزاماتها قصيرة الأجل.",
+   "en": "How quickly an asset can be turned into cash without losing much of its value, or an organisation's ability to meet its short-term obligations."
+  }
+ },
+ {
+  "id": "fin-hedging",
+  "domain": "finance",
+  "internal": false,
+  "term": {
+   "he": "גידור",
+   "ar": "التحوط",
+   "en": "hedging"
+  },
+  "variants": {
+   "he": [
+    "הגידור"
+   ],
+   "ar": [
+    "تحوط"
+   ]
+  },
+  "definition": {
+   "he": "פעולה פיננסית שנועדה לצמצם סיכון, למשל מפני שינויים בשער מטבע או במחיר סחורה, באמצעות נקיטת פוזיציה נגדית.",
+   "ar": "إجراء مالي يهدف إلى تقليل المخاطر، مثل تقلبات سعر الصرف أو أسعار السلع، عبر اتخاذ مركز معاكس.",
+   "en": "A financial position taken to reduce risk, for example from changes in exchange rates or commodity prices, by holding an offsetting position."
+  }
+ },
+ {
+  "id": "fin-balance-sheet",
+  "domain": "finance",
+  "internal": false,
+  "term": {
+   "he": "מאזן",
+   "ar": "الميزانية العمومية",
+   "en": "balance sheet"
+  },
+  "variants": {
+   "he": [
+    "המאזן"
+   ],
+   "ar": [
+    "ميزانية عمومية"
+   ]
+  },
+  "definition": {
+   "he": "דוח כספי המציג את הנכסים, ההתחייבויות וההון העצמי של חברה במועד מסוים.",
+   "ar": "بيان مالي يعرض أصول الشركة والتزاماتها وحقوق الملكية في تاريخ محدد.",
+   "en": "A financial statement showing a company's assets, liabilities and equity at a specific date."
+  }
+ },
+ {
+  "id": "fin-dividend",
+  "domain": "finance",
+  "internal": false,
+  "term": {
+   "he": "דיבידנד",
+   "ar": "توزيعات الأرباح",
+   "en": "dividend"
+  },
+  "variants": {
+   "he": [
+    "הדיבידנד",
+    "דיווידנד"
+   ],
+   "ar": [
+    "أرباح موزعة"
+   ]
+  },
+  "definition": {
+   "he": "חלק מרווחי החברה המחולק לבעלי המניות, בדרך כלל במזומן.",
+   "ar": "جزء من أرباح الشركة يُوزَّع على المساهمين، وعادةً ما يكون نقداً.",
+   "en": "A share of a company's profits paid out to its shareholders, usually in cash."
+  }
+ },
+ {
+  "id": "it-firewall",
+  "domain": "it",
+  "internal": false,
+  "term": {
+   "he": "חומת אש",
+   "ar": "جدار الحماية",
+   "en": "firewall"
+  },
+  "variants": {
+   "he": [
+    "חומת-אש",
+    "פיירוול"
+   ],
+   "ar": [
+    "جدار حماية"
+   ]
+  },
+  "definition": {
+   "he": "רכיב תוכנה או חומרה המסנן תעבורת רשת לפי כללים מוגדרים וחוסם גישה לא מורשית.",
+   "ar": "مكوّن برمجي أو جهاز يرشّح حركة الشبكة وفق قواعد محددة ويمنع الوصول غير المصرح به.",
+   "en": "A software or hardware component that filters network traffic according to set rules and blocks unauthorised access."
+  }
+ },
+ {
+  "id": "it-encryption",
+  "domain": "it",
+  "internal": false,
+  "term": {
+   "he": "הצפנה",
+   "ar": "التشفير",
+   "en": "encryption"
+  },
+  "variants": {
+   "he": [
+    "ההצפנה"
+   ],
+   "ar": [
+    "تشفير"
+   ]
+  },
+  "definition": {
+   "he": "המרת מידע לצורה שאינה קריאה, כך שרק מי שמחזיק במפתח המתאים יכול לשחזר את המידע המקורי.",
+   "ar": "تحويل البيانات إلى صيغة غير مقروءة بحيث لا يستطيع استعادتها إلا من يملك المفتاح المناسب.",
+   "en": "Converting data into an unreadable form so that only someone with the right key can recover the original."
+  }
+ },
+ {
+  "id": "it-cache",
+  "domain": "it",
+  "internal": false,
+  "term": {
+   "he": "מטמון",
+   "ar": "ذاكرة التخزين المؤقت",
+   "en": "cache"
+  },
+  "variants": {
+   "he": [
+    "זיכרון מטמון",
+    "קאש"
+   ],
+   "ar": [
+    "الكاش"
+   ]
+  },
+  "definition": {
+   "he": "אזור אחסון מהיר השומר עותקים של נתונים שנעשה בהם שימוש לאחרונה, כדי לקצר את זמן הגישה אליהם.",
+   "ar": "مساحة تخزين سريعة تحفظ نسخاً من البيانات المستخدمة مؤخراً لتسريع الوصول إليها.",
+   "en": "A fast storage area that keeps copies of recently used data to make access to it quicker."
+  }
+ },
+ {
+  "id": "it-backup",
+  "domain": "it",
+  "internal": false,
+  "term": {
+   "he": "גיבוי",
+   "ar": "النسخ الاحتياطي",
+   "en": "backup"
+  },
+  "variants": {
+   "he": [
+    "הגיבוי"
+   ],
+   "ar": [
+    "نسخة احتياطية"
+   ]
+  },
+  "definition": {
+   "he": "עותק של נתונים הנשמר בנפרד, כדי שניתן יהיה לשחזר אותם במקרה של תקלה, מחיקה או מתקפה.",
+   "ar": "نسخة من البيانات تُحفظ بشكل منفصل لاستعادتها عند حدوث عطل أو حذف أو هجوم.",
+   "en": "A copy of data stored separately so it can be restored after a failure, deletion or attack."
+  }
+ },
+ {
+  "id": "legal-poa",
+  "domain": "legal",
+  "internal": false,
+  "term": {
+   "he": "ייפוי כוח",
+   "ar": "التوكيل",
+   "en": "power of attorney"
+  },
+  "variants": {
+   "he": [
+    "יפוי כח",
+    "ייפוי כח"
+   ],
+   "ar": [
+    "وكالة قانونية",
+    "توكيل"
+   ]
+  },
+  "definition": {
+   "he": "מסמך משפטי שבו אדם מסמיך אדם אחר לפעול בשמו בעניינים מסוימים או בכלל העניינים.",
+   "ar": "وثيقة قانونية يفوّض فيها شخصٌ شخصاً آخر للتصرف نيابة عنه في أمور محددة أو في جميع الأمور.",
+   "en": "A legal document in which one person authorises another to act on their behalf in specific or all matters."
+  }
+ },
+ {
+  "id": "legal-nda",
+  "domain": "legal",
+  "internal": false,
+  "term": {
+   "he": "הסכם סודיות",
+   "ar": "اتفاقية عدم الإفصاح",
+   "en": "non-disclosure agreement"
+  },
+  "variants": {
+   "he": [
+    "NDA",
+    "הסכם שמירת סודיות"
+   ],
+   "ar": [
+    "اتفاقية سرية",
+    "NDA"
+   ]
+  },
+  "definition": {
+   "he": "חוזה שבו הצדדים מתחייבים שלא לחשוף בפני צדדים שלישיים מידע סודי שקיבלו.",
+   "ar": "عقد يلتزم فيه الأطراف بعدم إفشاء المعلومات السرية المقدمة لهم إلى أي طرف ثالث.",
+   "en": "A contract in which the parties agree not to disclose confidential information they receive to third parties."
+  }
+ },
+ {
+  "id": "legal-limitation",
+  "domain": "legal",
+  "internal": false,
+  "term": {
+   "he": "התיישנות",
+   "ar": "التقادم",
+   "en": "statute of limitations"
+  },
+  "variants": {
+   "he": [
+    "ההתיישנות"
+   ],
+   "ar": [
+    "مدة التقادم"
+   ]
+  },
+  "definition": {
+   "he": "פרק הזמן הקבוע בחוק שלאחריו לא ניתן עוד להגיש תביעה או כתב אישום בגין אירוע מסוים.",
+   "ar": "المدة التي يحددها القانون والتي لا يجوز بعدها رفع دعوى أو توجيه اتهام بشأن واقعة معينة.",
+   "en": "The period set by law after which a lawsuit or criminal charge can no longer be brought for a given event."
+  }
+ },
+ {
+  "id": "legal-guarantee",
+  "domain": "legal",
+  "internal": false,
+  "term": {
+   "he": "ערבות",
+   "ar": "الكفالة",
+   "en": "guarantee"
+  },
+  "variants": {
+   "he": [
+    "הערבות"
+   ],
+   "ar": [
+    "كفالة"
+   ]
+  },
+  "definition": {
+   "he": "התחייבות של צד שלישי לפרוע חוב או למלא התחייבות אם החייב המקורי לא יעשה זאת.",
+   "ar": "التزام طرف ثالث بسداد دين أو الوفاء بالتزام إذا لم يقم المدين الأصلي بذلك.",
+   "en": "A third party's commitment to pay a debt or fulfil an obligation if the original debtor does not."
+  }
+ },
+ {
+  "id": "med-blood-pressure",
+  "domain": "medical",
+  "internal": false,
+  "term": {
+   "he": "לחץ דם",
+   "ar": "ضغط الدم",
+   "en": "blood pressure"
+  },
+  "variants": {
+   "he": [
+    "לחץ הדם"
+   ],
+   "ar": [
+    "ضغط دم"
+   ]
+  },
+  "definition": {
+   "he": "הכוח שהדם מפעיל על דפנות כלי הדם, הנמדד כשני ערכים: סיסטולי (בעת התכווצות הלב) ודיאסטולי (בעת הרפייתו).",
+   "ar": "القوة التي يضغط بها الدم على جدران الأوعية الدموية، وتُقاس بقيمتين: الانقباضي (عند انقباض القلب) والانبساطي (عند ارتخائه).",
+   "en": "The force blood exerts on the walls of blood vessels, measured as two values: systolic (when the heart contracts) and diastolic (when it relaxes)."
+  }
+ },
+ {
+  "id": "med-antibiotic",
+  "domain": "medical",
+  "internal": false,
+  "term": {
+   "he": "אנטיביוטיקה",
+   "ar": "المضاد الحيوي",
+   "en": "antibiotic"
+  },
+  "variants": {
+   "he": [
+    "אנטיביוטיקות"
+   ],
+   "ar": [
+    "مضاد حيوي",
+    "مضادات حيوية"
+   ]
+  },
+  "definition": {
+   "he": "תרופה המשמידה חיידקים או מעכבת את התרבותם. אינה יעילה נגד נגיפים.",
+   "ar": "دواء يقتل البكتيريا أو يوقف تكاثرها، ولا يفيد ضد الفيروسات.",
+   "en": "A medicine that kills bacteria or stops them multiplying. It does not work against viruses."
+  }
+ },
+ {
+  "id": "med-inflammation",
+  "domain": "medical",
+  "internal": false,
+  "term": {
+   "he": "דלקת",
+   "ar": "الالتهاب",
+   "en": "inflammation"
+  },
+  "variants": {
+   "he": [
+    "הדלקת"
+   ],
+   "ar": [
+    "التهاب"
+   ]
+  },
+  "definition": {
+   "he": "תגובה של מערכת החיסון לפגיעה או לזיהום, המתבטאת לרוב באדמומיות, חום, נפיחות וכאב.",
+   "ar": "استجابة الجهاز المناعي لإصابة أو عدوى، وتظهر غالباً على شكل احمرار وحرارة وتورم وألم.",
+   "en": "The immune system's response to injury or infection, usually showing as redness, heat, swelling and pain."
+  }
+ },
+ {
+  "id": "med-vaccine",
+  "domain": "medical",
+  "internal": false,
+  "term": {
+   "he": "חיסון",
+   "ar": "اللقاح",
+   "en": "vaccine"
+  },
+  "variants": {
+   "he": [
+    "החיסון",
+    "תרכיב"
+   ],
+   "ar": [
+    "لقاح",
+    "اللقاحات"
+   ]
+  },
+  "definition": {
+   "he": "תכשיר המעורר את מערכת החיסון לייצר הגנה מפני מחלה מסוימת, בלי לגרום למחלה עצמה.",
+   "ar": "مستحضر يحفّز الجهاز المناعي على تكوين مناعة ضد مرض معيّن دون أن يسبب المرض نفسه.",
+   "en": "A preparation that prompts the immune system to build protection against a specific disease without causing the disease."
+  }
+ },
+ {
+  "id": "hr-notice",
+  "domain": "hr",
+  "internal": false,
+  "term": {
+   "he": "תקופת הודעה מוקדמת",
+   "ar": "فترة الإشعار",
+   "en": "notice period"
+  },
+  "variants": {
+   "he": [
+    "הודעה מוקדמת",
+    "ההודעה המוקדמת"
+   ],
+   "ar": [
+    "الإشعار المسبق",
+    "مهلة الإشعار"
+   ]
+  },
+  "definition": {
+   "he": "פרק הזמן שבין מסירת הודעה על סיום העבודה, מצד העובד או המעסיק, לבין היום האחרון בפועל.",
+   "ar": "المدة بين إبلاغ أحد الطرفين، العامل أو صاحب العمل، بإنهاء العمل وبين آخر يوم عمل فعلي.",
+   "en": "The time between either the employee or the employer giving notice of termination and the actual last working day."
+  }
+ },
+ {
+  "id": "hr-severance",
+  "domain": "hr",
+  "internal": false,
+  "term": {
+   "he": "פיצויי פיטורים",
+   "ar": "مكافأة نهاية الخدمة",
+   "en": "severance pay"
+  },
+  "variants": {
+   "he": [
+    "פיצויי פיטורין"
+   ],
+   "ar": [
+    "تعويض نهاية الخدمة"
+   ]
+  },
+  "definition": {
+   "he": "תשלום שמעסיק משלם לעובד בעת סיום העסקה בנסיבות שקובע החוק, בדרך כלל לפי שכר וותק.",
+   "ar": "مبلغ يدفعه صاحب العمل للعامل عند انتهاء الخدمة في الحالات التي يحددها القانون، ويُحسب عادةً حسب الراتب ومدة الخدمة.",
+   "en": "A payment an employer makes to an employee when employment ends in circumstances set by law, usually based on salary and length of service."
+  }
+ },
+ {
+  "id": "hr-probation",
+  "domain": "hr",
+  "internal": false,
+  "term": {
+   "he": "תקופת ניסיון",
+   "ar": "فترة التجربة",
+   "en": "probation period"
+  },
+  "variants": {
+   "he": [
+    "תקופת הניסיון"
+   ],
+   "ar": [
+    "فترة الاختبار"
+   ]
+  },
+  "definition": {
+   "he": "התקופה הראשונה בעבודה, שבה המעסיק והעובד בודקים את ההתאמה ולעיתים חלים בה תנאי סיום מקלים.",
+   "ar": "الفترة الأولى من العمل التي يختبر فيها صاحب العمل والعامل مدى الملاءمة، وقد تُطبق فيها شروط إنهاء أيسر.",
+   "en": "The first period of a job, in which employer and employee check the fit, sometimes with easier termination terms."
+  }
+ },
+ {
+  "id": "med-endurance",
+  "domain": "medical",
+  "internal": false,
+  "term": {
+   "he": "סיבולת",
+   "ar": "التحمّل",
+   "en": "endurance"
+  },
+  "variants": {
+   "he": [
+    "הסיבולת",
+    "סבולת",
+    "כושר סיבולת"
+   ],
+   "ar": [
+    "قوة التحمّل",
+    "القدرة على التحمّل"
+   ]
+  },
+  "definition": {
+   "he": "היכולת להחזיק מעמד, להתמיד או לסבול משהו לאורך זמן – ובכושר גופני, היכולת לעמוד במאמץ רצוף.",
+   "ar": "القدرة على الصمود والمثابرة أو احتمال أمر ما لفترة طويلة، وفي اللياقة البدنية: القدرة على مواصلة جهد متواصل.",
+   "en": "The ability to hold out, persevere or bear something over a long time; in physical fitness, the ability to sustain continuous effort."
+  }
+ },
+ {
+  "id": "eng-prototype",
+  "domain": "engineering",
+  "internal": false,
+  "term": {
+   "he": "אב טיפוס",
+   "ar": "النموذج الأولي",
+   "en": "prototype"
+  },
+  "variants": {
+   "he": [
+    "אב-טיפוס",
+    "פרוטוטיפ"
+   ],
+   "ar": [
+    "نموذج أولي"
+   ]
+  },
+  "definition": {
+   "he": "גרסה מוקדמת של מוצר הנבנית כדי לבדוק רעיון, תכנון או התנהגות לפני ייצור.",
+   "ar": "نسخة مبكرة من منتج تُبنى لاختبار فكرة أو تصميم أو سلوك قبل الإنتاج.",
+   "en": "An early version of a product built to test an idea, design or behaviour before production."
+  }
+ },
+ {
+  "id": "eng-preventive-maintenance",
+  "domain": "engineering",
+  "internal": false,
+  "term": {
+   "he": "תחזוקה מונעת",
+   "ar": "الصيانة الوقائية",
+   "en": "preventive maintenance"
+  },
+  "variants": {
+   "he": [
+    "התחזוקה המונעת"
+   ],
+   "ar": [
+    "صيانة وقائية"
+   ]
+  },
+  "definition": {
+   "he": "עבודות תחזוקה מתוכננות המבוצעות באופן קבוע כדי למנוע תקלות, ולא בתגובה להן.",
+   "ar": "أعمال صيانة مخطط لها تُنفَّذ بانتظام لمنع الأعطال بدلاً من الاستجابة لها بعد وقوعها.",
+   "en": "Scheduled maintenance carried out regularly to prevent failures rather than in response to them."
+  }
+ },
+ {
+  "id": "gen-ceo",
+  "domain": "management",
+  "internal": false,
+  "term": {
+   "he": "מנכ\"ל",
+   "ar": "الرئيس التنفيذي",
+   "en": "chief executive officer"
+  },
+  "variants": {
+   "he": [
+    "מנכ״ל",
+    "מנהל כללי"
+   ],
+   "ar": [
+    "المدير التنفيذي",
+    "رئيس تنفيذي"
+   ]
+  },
+  "definition": {
+   "he": "בעל התפקיד הבכיר ביותר בהנהלת חברה, האחראי על ניהולה השוטף ועל ביצוע מדיניות הדירקטוריון.",
+   "ar": "أعلى منصب في الإدارة التنفيذية للشركة، مسؤول عن إدارتها اليومية وتنفيذ سياسات مجلس الإدارة.",
+   "en": "The most senior executive in a company, responsible for day-to-day management and carrying out the board's policies."
+  }
+ },
+ {
+  "id": "int-green-table",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "שולחן ירוק",
+   "en": "green table"
+  },
+  "variants": {
+   "he": [
+    "השולחן הירוק"
+   ]
+  },
+  "definition": {
+   "he": "ישיבת אישור התקציב הרבעונית של הנהלת החטיבה. כל בקשה מעל 50,000 ש\"ח חייבת לעבור בה לפני הזמנה.",
+   "en": "The division management's quarterly budget approval meeting. Any request above 50,000 NIS must pass it before ordering."
+  }
+ },
+ {
+  "id": "int-blue-track",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "מסלול כחול",
+   "en": "blue track"
+  },
+  "variants": {
+   "he": [
+    "המסלול הכחול"
+   ]
+  },
+  "definition": {
+   "he": "מסלול רכש מקוצר לרכישות של עד 5,000 ש\"ח, באישור ראש צוות בלבד וללא הצעות מחיר משלושה ספקים.",
+   "en": "A shortened procurement route for purchases up to 5,000 NIS, approved by a team lead alone and without three supplier quotes."
+  }
+ },
+ {
+  "id": "int-form-7",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "טופס 7",
+   "en": "form 7"
+  },
+  "variants": {
+   "he": [
+    "טופס שבע",
+    "טופס-7"
+   ]
+  },
+  "definition": {
+   "he": "הטופס הפנימי להחזרת ציוד למחסן. יש למלא בו את מספר הנכס לפני העזיבה או ההעברה למחלקה אחרת.",
+   "en": "The internal form for returning equipment to the warehouse. Fill it in with the asset number before leaving or moving to another department."
+  }
+ },
+ {
+  "id": "int-quiet-window",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "חלון שקט",
+   "en": "quiet window"
+  },
+  "variants": {
+   "he": [
+    "החלון השקט"
+   ]
+  },
+  "definition": {
+   "he": "תקופה שבה אסור לבצע פריסות בסביבת הייצור, בדרך כלל השבוע שלפני סגירת רבעון. חריגה מחייבת אישור מנהל התפעול.",
+   "en": "A period in which production deployments are not allowed, usually the week before quarter close. Exceptions need the operations manager's approval."
+  }
+ },
+ {
+  "id": "int-tps",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "תפ\"ש"
+  },
+  "variants": {
+   "he": [
+    "תפ״ש",
+    "תפש"
+   ]
+  },
+  "definition": {
+   "he": "ראשי תיבות של \"תוכנית פריסה שנתית\": המסמך שבו כל מחלקה מפרטת אילו מערכות יעלו לאוויר במהלך השנה ובאיזה רבעון."
+  }
+ },
+ {
+  "id": "int-green-file",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "الملف الأخضر",
+   "en": "green file"
+  },
+  "variants": {
+   "ar": [
+    "ملف أخضر"
+   ]
+  },
+  "definition": {
+   "ar": "حزمة تهيئة الموظفين الجدد، وتشمل نماذج التوظيف وتعليمات السلامة وطلب حاسوب محمول. يجب إعادتها موقّعة خلال أسبوع.",
+   "en": "The onboarding package for new employees: hiring forms, safety instructions and the laptop request. It must be returned signed within a week."
+  }
+ },
+ {
+  "id": "int-zero-point",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "نقطة الصفر",
+   "en": "point zero"
+  },
+  "variants": {
+   "ar": [
+    "نقطة صفر"
+   ]
+  },
+  "definition": {
+   "ar": "الاجتماع الأسبوعي صباح كل أحد لمراجعة الحوادث التي وقعت في الأسبوع الماضي وتحديد المسؤول عن متابعة كل منها.",
+   "en": "The weekly meeting every Sunday morning that reviews last week's incidents and assigns an owner to follow up each one."
+  }
+ },
+ {
+  "id": "int-transit-card",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "بطاقة الدخول المؤقتة",
+   "en": "transit card"
+  },
+  "variants": {
+   "ar": [
+    "بطاقة دخول مؤقتة"
+   ]
+  },
+  "definition": {
+   "ar": "بطاقة دخول مؤقتة تُمنح للزوار والمقاولين لمدة أقصاها ثلاثون يوماً، ويُصدرها قسم الأمن بطلب من الموظف المضيف.",
+   "en": "A temporary access badge for visitors and contractors, valid for up to thirty days, issued by security at the host employee's request."
+  }
+ },
+ {
+  "id": "int-tuesday-committee",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "لجنة الثلاثاء"
+  },
+  "variants": {
+   "ar": [
+    "لجنة يوم الثلاثاء"
+   ]
+  },
+  "definition": {
+   "ar": "اللجنة التي تجتمع كل يوم ثلاثاء للموافقة على الاستثناءات من سياسات الشراء والتوظيف، وتتطلب طلباً مكتوباً قبل يومين على الأقل."
+  }
+ },
+ {
+  "id": "int-yellow-track",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "מסלול צהוב",
+   "en": "yellow track"
+  },
+  "variants": {
+   "he": [
+    "המסלול הצהוב"
+   ]
+  },
+  "definition": {
+   "he": "מסלול רכש לרכישות בין 5,000 ל-50,000 ש\"ח. נדרשות שלוש הצעות מחיר, ואם לא נבחר הספק הזול ביותר יש לקבל אישור של \"ועדת חריגים\".",
+   "en": "Procurement route for purchases between 5,000 and 50,000 NIS. Three quotes are required; if the cheapest supplier isn't chosen, the \"exceptions committee\" must approve."
+  },
+  "refs": [
+   "int-exceptions-committee"
+  ],
+  "chain_questions": {
+   "he": [
+    "במסלול צהוב, מי מאשר רכישה כשלא בוחרים את הספק הזול ביותר, ומה צריך להגיש לו?",
+    "בחרנו ספק שאינו הזול ביותר במסלול צהוב. ממי צריך אישור, ואיך מבקשים אותו?"
+   ]
+  }
+ },
+ {
+  "id": "int-exceptions-committee",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "ועדת חריגים",
+   "en": "exceptions committee"
+  },
+  "variants": {
+   "he": [
+    "ועדת החריגים"
+   ]
+  },
+  "definition": {
+   "he": "הוועדה שמאשרת חריגות מנוהלי הרכש והגיוס. מתכנסת ביום שני הראשון של כל חודש. בקשה אליה מוגשת על גבי \"טופס 31\" לפחות שלושה ימי עבודה מראש.",
+   "en": "Approves exceptions to the procurement and hiring procedures. Meets on the first Monday of each month. Requests are submitted on \"form 31\" at least three working days in advance."
+  },
+  "refs": [
+   "int-form-31"
+  ],
+  "chain_questions": {
+   "he": [
+    "איך מגישים בקשה לוועדת חריגים, ומה צריך לכלול בה?"
+   ]
+  }
+ },
+ {
+  "id": "int-form-31",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "טופס 31",
+   "en": "form 31"
+  },
+  "variants": {
+   "he": [
+    "טופס שלושים ואחת",
+    "טופס-31"
+   ]
+  },
+  "definition": {
+   "he": "טופס בקשה לחריגה מנוהל. כולל את סיבת החריגה, את העלות הצפויה ואת חתימת המנהל הישיר.",
+   "en": "Request form for an exception to a procedure. Includes the reason, the expected cost and the direct manager's signature."
+  }
+ },
+ {
+  "id": "int-fast-hiring",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "נוהל גיוס מהיר",
+   "en": "fast hiring procedure"
+  },
+  "variants": {
+   "he": [
+    "נוהל הגיוס המהיר"
+   ]
+  },
+  "definition": {
+   "he": "נוהל לגיוס עובד בתוך שבועיים במקרים דחופים. מחייב אישור של \"ועדת חריגים\" ובדיקת רקע מקוצרת.",
+   "en": "Procedure for hiring within two weeks in urgent cases. Requires approval of the \"exceptions committee\" and a shortened background check."
+  },
+  "refs": [
+   "int-exceptions-committee"
+  ],
+  "chain_questions": {
+   "he": [
+    "מי צריך לאשר גיוס לפי נוהל גיוס מהיר, ואיך מגישים לו את הבקשה?"
+   ]
+  }
+ },
+ {
+  "id": "int-change-freeze",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "הקפאת שינויים",
+   "en": "change freeze"
+  },
+  "variants": {
+   "he": [
+    "הקפאת השינויים"
+   ]
+  },
+  "definition": {
+   "he": "השבוע שלפני השקה של גרסה ראשית, שבו אסור לשנות הגדרות רשת או שרתים. שינוי דחוף בתקופה הזו מחייב אישור של \"פורום תשתיות\".",
+   "en": "The week before a major release, when network and server settings may not be changed. An urgent change in this period needs approval from the \"infrastructure forum\"."
+  },
+  "refs": [
+   "int-infra-forum"
+  ],
+  "chain_questions": {
+   "he": [
+    "בזמן הקפאת שינויים, מי יכול לאשר שינוי דחוף, ומתי אפשר להביא אליו את הבקשה?"
+   ]
+  }
+ },
+ {
+  "id": "int-infra-forum",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "פורום תשתיות",
+   "en": "infrastructure forum"
+  },
+  "variants": {
+   "he": [
+    "פורום התשתיות"
+   ]
+  },
+  "definition": {
+   "he": "פורום של מנהלי התשתיות שמתכנס בכל יום רביעי בשעה 14:00 ומאשר שינויים ברשת ובשרתי הייצור.",
+   "en": "Forum of infrastructure managers that meets every Wednesday at 14:00 and approves changes to the network and production servers."
+  }
+ },
+ {
+  "id": "int-outage",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "נוהל השבתה",
+   "en": "outage procedure"
+  },
+  "variants": {
+   "he": [
+    "נוהל ההשבתה"
+   ]
+  },
+  "definition": {
+   "he": "נוהל לטיפול בתקלה שמשביתה שירות ללקוחות. יש להודיע מיד ל\"צוות כוננות\" ולפתוח קריאה במערכת הקריאות.",
+   "en": "Procedure for a fault that takes a customer service down. Notify the \"on-call team\" immediately and open a ticket."
+  },
+  "refs": [
+   "int-oncall"
+  ],
+  "chain_questions": {
+   "he": [
+    "לפי נוהל השבתה, למי מודיעים, ובאיזה מספר משיגים אותו?",
+    "יש לנו השבתה ללקוחות. לפי הנוהל, את מי מעדכנים ואיך יוצרים איתו קשר?"
+   ]
+  }
+ },
+ {
+  "id": "int-oncall",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "צוות כוננות",
+   "en": "on-call team"
+  },
+  "variants": {
+   "he": [
+    "צוות הכוננות"
+   ]
+  },
+  "definition": {
+   "he": "הצוות שזמין מחוץ לשעות העבודה לטיפול בתקלות קריטיות. פונים אליו דרך \"קו 5\".",
+   "en": "The team available outside working hours for critical faults. Reached through \"line 5\"."
+  },
+  "refs": [
+   "int-line5"
+  ],
+  "chain_questions": {
+   "he": [
+    "איך משיגים את צוות כוננות בלילה? תן לי את המספר."
+   ]
+  }
+ },
+ {
+  "id": "int-line5",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "קו 5",
+   "en": "line 5"
+  },
+  "variants": {
+   "he": [
+    "קו חמש",
+    "קו-5"
+   ]
+  },
+  "definition": {
+   "he": "קו הטלפון הפנימי של צוות הכוננות, בשלוחה 5555. משמש רק לתקלות שמשביתות שירות ללקוחות.",
+   "en": "The on-call team's internal phone line, extension 5555. Only for faults that take a customer service down."
+  }
+ },
+ {
+  "id": "int-leak",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "נוהל דליפה",
+   "en": "leak procedure"
+  },
+  "variants": {
+   "he": [
+    "נוהל הדליפה"
+   ]
+  },
+  "definition": {
+   "he": "נוהל לטיפול בחשד לדליפת מידע. העובד שזיהה חשד לדליפה מנתק את המחשב מהרשת וממלא \"טופס 22\".",
+   "en": "Procedure for a suspected data leak. The employee who found it disconnects the computer from the network and fills in \"form 22\"."
+  },
+  "refs": [
+   "int-form-22"
+  ],
+  "chain_questions": {
+   "he": [
+    "לפי נוהל דליפה, איזה טופס ממלאים, ואיך יוצרים קשר עם הגורם שמקבל אותו?"
+   ]
+  }
+ },
+ {
+  "id": "int-form-22",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "טופס 22",
+   "en": "form 22"
+  },
+  "variants": {
+   "he": [
+    "טופס עשרים ושתיים",
+    "טופס-22"
+   ]
+  },
+  "definition": {
+   "he": "טופס לדיווח על אירוע אבטחת מידע. יש למלא אותו בתוך 24 שעות מגילוי האירוע ולהעביר אותו ל\"מוקד סייבר\".",
+   "en": "Form for reporting an information security incident. Fill it in within 24 hours of discovery and send it to the \"cyber center\"."
+  },
+  "refs": [
+   "int-cyber-center"
+  ],
+  "chain_questions": {
+   "he": [
+    "לאן מעבירים את טופס 22, ובאיזו שלוחה משיגים אותם?"
+   ]
+  }
+ },
+ {
+  "id": "int-cyber-center",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "מוקד סייבר",
+   "en": "cyber center"
+  },
+  "variants": {
+   "he": [
+    "מוקד הסייבר"
+   ]
+  },
+  "definition": {
+   "he": "היחידה שמטפלת באירועי אבטחת מידע. זמינה 24 שעות ביממה בשלוחה 4400.",
+   "en": "The unit that handles information security incidents. Available 24 hours a day at extension 4400."
+  }
+ },
+ {
+  "id": "int-innovation-budget",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "תקציב חדשנות",
+   "en": "innovation budget"
+  },
+  "variants": {
+   "he": [
+    "תקציב החדשנות"
+   ]
+  },
+  "definition": {
+   "he": "תקציב שנתי לניסויים בטכנולוגיות חדשות, עד 200,000 ש\"ח לפרויקט. פרויקט גדול יותר טעון אישור של \"ועדת היגוי דיגיטלית\".",
+   "en": "Annual budget for experiments with new technologies, up to 200,000 NIS per project. A larger project needs approval of the \"digital steering committee\"."
+  },
+  "refs": [
+   "int-digital-steering"
+  ],
+  "chain_questions": {
+   "he": [
+    "פרויקט שלנו עולה יותר ממה שמאפשר תקציב חדשנות. מי צריך לאשר אותו, ומתי הגורם הזה מתכנס?"
+   ]
+  }
+ },
+ {
+  "id": "int-digital-steering",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "ועדת היגוי דיגיטלית",
+   "en": "digital steering committee"
+  },
+  "variants": {
+   "he": [
+    "ועדת ההיגוי הדיגיטלית"
+   ]
+  },
+  "definition": {
+   "he": "ועדה רבעונית שמאשרת פרויקטים דיגיטליים בתקציב של יותר מ-200,000 ש\"ח. מתכנסת בשבוע השני של כל רבעון.",
+   "en": "Quarterly committee that approves digital projects above 200,000 NIS. Meets in the second week of each quarter."
+  }
+ },
+ {
+  "id": "int-flex-day",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "יום גמיש",
+   "en": "flex day"
+  },
+  "variants": {
+   "he": [
+    "היום הגמיש"
+   ]
+  },
+  "definition": {
+   "he": "יום עבודה אחד בשבוע שבו מותר לעבוד מהבית בלי אישור מיוחד. יום נוסף מחייב הגשה של \"טופס 14\".",
+   "en": "One working day a week when working from home needs no special approval. An extra day requires submitting \"form 14\"."
+  },
+  "refs": [
+   "int-form-14"
+  ],
+  "chain_questions": {
+   "he": [
+    "מה צריך לעשות כדי לעבוד מהבית עוד יום מעבר ליום גמיש, ועד מתי צריך לבקש?"
+   ]
+  }
+ },
+ {
+  "id": "int-form-14",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "he": "טופס 14",
+   "en": "form 14"
+  },
+  "variants": {
+   "he": [
+    "טופס ארבע עשרה",
+    "טופס-14"
+   ]
+  },
+  "definition": {
+   "he": "טופס בקשה לעבודה מהבית. מגישים אותו למנהל הישיר עד יום חמישי בשבוע שלפני.",
+   "en": "Request form for working from home. Submitted to the direct manager by Thursday of the previous week."
+  }
+ },
+ {
+  "id": "int-yellow-track-ar",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "المسار الأصفر",
+   "en": "yellow track"
+  },
+  "variants": {
+   "ar": [
+    "مسار أصفر"
+   ]
+  },
+  "definition": {
+   "ar": "مسار للمشتريات التي تتراوح قيمتها بين 5,000 و50,000 شيكل. يتطلب ثلاثة عروض أسعار، وإذا لم يُختر أرخص مورّد فيجب الحصول على موافقة \"لجنة الثلاثاء\".",
+   "en": "Procurement route for purchases between 5,000 and 50,000 NIS. Three quotes; if the cheapest supplier isn't chosen, the \"Tuesday committee\" must approve."
+  },
+  "refs": [
+   "int-tuesday-committee"
+  ],
+  "chain_questions": {
+   "ar": [
+    "في المسار الأصفر، من يوافق على الشراء إذا لم نختر أرخص مورّد، ومتى تجتمع هذه الجهة؟"
+   ]
+  }
+ },
+ {
+  "id": "int-leak-ar",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "إجراء التعامل مع التسريب",
+   "en": "leak procedure"
+  },
+  "variants": {
+   "ar": [
+    "إجراء التعامل مع تسريب"
+   ]
+  },
+  "definition": {
+   "ar": "إجراء التعامل مع الاشتباه في تسريب معلومات. على الموظف الذي اشتبه بحدوث تسريب أن يفصل حاسوبه عن الشبكة ويعبّئ \"النموذج 22\".",
+   "en": "Procedure for a suspected data leak. The employee disconnects the computer and fills in \"form 22\"."
+  },
+  "refs": [
+   "int-form-22-ar"
+  ],
+  "chain_questions": {
+   "ar": [
+    "وفقاً لإجراء التعامل مع التسريب، ما النموذج الذي يجب تعبئته، وكيف يمكن التواصل مع الجهة التي تستلمه؟"
+   ]
+  }
+ },
+ {
+  "id": "int-form-22-ar",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "النموذج 22",
+   "en": "form 22"
+  },
+  "variants": {
+   "ar": [
+    "نموذج 22",
+    "النموذج-22"
+   ]
+  },
+  "definition": {
+   "ar": "نموذج الإبلاغ عن حادث يتعلق بأمن المعلومات. يجب تعبئته خلال 24 ساعة من اكتشاف الحادث وإرساله إلى \"مركز السايبر\".",
+   "en": "Form for reporting an information security incident, within 24 hours, sent to the \"cyber center\"."
+  },
+  "refs": [
+   "int-cyber-center-ar"
+  ],
+  "chain_questions": {
+   "ar": [
+    "إلى أين يُرسَل النموذج 22، وكيف يمكن الوصول إلى هذه الجهة؟"
+   ]
+  }
+ },
+ {
+  "id": "int-cyber-center-ar",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "مركز السايبر",
+   "en": "cyber center"
+  },
+  "variants": {
+   "ar": [
+    "مركز سايبر"
+   ]
+  },
+  "definition": {
+   "ar": "الوحدة المسؤولة عن حوادث أمن المعلومات، وتعمل على مدار الساعة على الرقم الداخلي 4400.",
+   "en": "The unit for information security incidents, available around the clock at extension 4400."
+  }
+ },
+ {
+  "id": "int-flex-day-ar",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "يوم العمل المرن",
+   "en": "flex day"
+  },
+  "variants": {
+   "ar": [
+    "يوم عمل مرن"
+   ]
+  },
+  "definition": {
+   "ar": "يوم عمل واحد في الأسبوع يُسمح فيه بالعمل من المنزل دون موافقة خاصة. أي يوم إضافي يتطلب تقديم \"النموذج 14\".",
+   "en": "One working day a week from home without special approval. An extra day requires \"form 14\"."
+  },
+  "refs": [
+   "int-form-14-ar"
+  ],
+  "chain_questions": {
+   "ar": [
+    "إذا أردت العمل من المنزل يوماً إضافياً غير يوم العمل المرن، فما المطلوب ومتى يجب تقديمه؟"
+   ]
+  }
+ },
+ {
+  "id": "int-form-14-ar",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "النموذج 14",
+   "en": "form 14"
+  },
+  "variants": {
+   "ar": [
+    "نموذج 14",
+    "النموذج-14"
+   ]
+  },
+  "definition": {
+   "ar": "نموذج طلب العمل من المنزل. يُقدَّم إلى المدير المباشر حتى يوم الخميس من الأسبوع السابق.",
+   "en": "Request form for working from home, submitted to the direct manager by Thursday of the previous week."
+  }
+ },
+ {
+  "id": "int-outage-ar",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "إجراء التعامل مع انقطاع الخدمة",
+   "en": "outage procedure"
+  },
+  "variants": {
+   "ar": [
+    "إجراء انقطاع الخدمة",
+    "إجراء التعامل مع انقطاع خدمة"
+   ]
+  },
+  "definition": {
+   "ar": "إجراء التعامل مع عطل يؤدي إلى توقف خدمة مقدّمة للعملاء. يجب إبلاغ \"فريق المناوبة\" فوراً وفتح تذكرة.",
+   "en": "Procedure for a fault that stops customer service. Notify the \"on-call team\" immediately and open a ticket."
+  },
+  "refs": [
+   "int-oncall-ar"
+  ],
+  "chain_questions": {
+   "ar": [
+    "وفقاً لإجراء التعامل مع انقطاع الخدمة، من يجب إبلاغه، وكيف يمكن الوصول إليه؟"
+   ]
+  }
+ },
+ {
+  "id": "int-oncall-ar",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "فريق المناوبة",
+   "en": "on-call team"
+  },
+  "variants": {
+   "ar": [
+    "فريق مناوبة"
+   ]
+  },
+  "definition": {
+   "ar": "الفريق المتاح خارج ساعات العمل لمعالجة الأعطال الحرجة، ويمكن الوصول إليه عبر \"الخط 5\".",
+   "en": "Available outside working hours for critical faults, reached through \"line 5\"."
+  },
+  "refs": [
+   "int-line5-ar"
+  ],
+  "chain_questions": {
+   "ar": [
+    "كيف أتواصل مع فريق المناوبة ليلاً؟ ما الرقم؟"
+   ]
+  }
+ },
+ {
+  "id": "int-line5-ar",
+  "domain": "internal",
+  "internal": true,
+  "term": {
+   "ar": "الخط 5",
+   "en": "line 5"
+  },
+  "variants": {
+   "ar": [
+    "خط 5",
+    "الخط-5"
+   ]
+  },
+  "definition": {
+   "ar": "خط الهاتف الداخلي لفريق المناوبة على الرقم الداخلي 5555، ويُستخدم فقط للأعطال التي توقف خدمة مقدّمة للعملاء.",
+   "en": "The on-call team's internal line, extension 5555, only for faults that stop customer service."
+  }
+ }
+]

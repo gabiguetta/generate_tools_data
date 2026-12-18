@@ -1,0 +1,5 @@
+include: _default_template_yaml
+task: glossary_tools_exact_reform
+task_alias: exact_reform
+process_docs_filter:
+  subset: exact_reform

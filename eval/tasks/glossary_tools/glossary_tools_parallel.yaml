@@ -1,0 +1,5 @@
+include: _default_template_yaml
+task: glossary_tools_parallel
+task_alias: parallel
+process_docs_filter:
+  subset: parallel

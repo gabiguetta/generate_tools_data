@@ -1,0 +1,69 @@
+task 1bce8ead-be16-f334-b373-190c2a4b1bff failed: HTTP 400: {
+  "error": {
+    "message": "Invalid 'tools[1].function.name': string does not match pattern. Expected a string that matches the pattern '^[a-zA-Z0-9_-]+$'.",
+    "type": "invalid_request_error",
+    "param": "tools[1].function.name",
+    "code": "invalid_value"
+  }
+}
+task 55ded971-df05-b473-7061-f2749f1d94ab failed: HTTP 400: {
+  "error": {
+    "message": "Invalid 'tools[1].function.name': string does not match pattern. Expected a string that matches the pattern '^[a-zA-Z0-9_-]+$'.",
+    "type": "invalid_request_error",
+    "param": "tools[1].function.name",
+    "code": "invalid_value"
+  }
+}
+task fd31312a-353d-2713-8a44-07b728f57d27 failed: HTTP 400: {
+  "error": {
+    "message": "Invalid 'tools[1].function.name': string does not match pattern. Expected a string that matches the pattern '^[a-zA-Z0-9_-]+$'.",
+    "type": "invalid_request_error",
+    "param": "tools[1].function.name",
+    "code": "invalid_value"
+  }
+}
+task f8b0864d-d15f-bfe2-8808-3cd484051931 failed: HTTP 400: {
+  "error": {
+    "message": "Invalid 'tools[3].function.name': string does not match pattern. Expected a string that matches the pattern '^[a-zA-Z0-9_-]+$'.",
+    "type": "invalid_request_error",
+    "param": "tools[3].function.name",
+    "code": "invalid_value"
+  }
+}
+{
+ "tasks": 60,
+ "turns": 74,
+ "call_turns": 74,
+ "no_call_turns": 0,
+ "called": 0.9459,
+ "text_call_not_parsed": 0.0,
+ "right_tool": 0.8378,
+ "args_valid": 0.9459,
+ "calls_match": 0.8243,
+ "exec_ok": 0.9189,
+ "no_call_ok": null,
+ "answered": 1.0,
+ "lang_ok": 1.0,
+ "judge_correct": 0.5,
+ "calls_per_call_turn": 1.149,
+ "expected_calls_per_call_turn": 1.176,
+ "task_success": 0.35,
+ "by_subset": {
+  "miss": {
+   "tasks": 37,
+   "task_success": 0.2703
+  },
+  "multi_turn": {
+   "tasks": 14,
+   "task_success": 0.4286
+  },
+  "parallel": {
+   "tasks": 9,
+   "task_success": 0.5556
+  }
+ },
+ "model": "gpt-6-luna",
+ "tasks_file": "runs/miss_tasks.jsonl",
+ "tool_mode": "cached",
+ "failed_tasks": 4
+}

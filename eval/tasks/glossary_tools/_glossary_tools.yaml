@@ -1,0 +1,35 @@
+group: glossary_tools
+task:
+  - glossary_tools_hit_single
+  - glossary_tools_internal_hit
+  - glossary_tools_parallel
+  - glossary_tools_miss
+  - glossary_tools_retry
+  - glossary_tools_translate
+  - glossary_tools_multi_turn
+  - glossary_tools_no_call
+  - glossary_tools_list_domain
+  - glossary_tools_general_search
+  - glossary_tools_exact_reform
+  - glossary_tools_chain
+aggregate_metric_list:
+  - metric: task_success
+    aggregation: mean
+    weight_by_size: true
+  - metric: call_parsed
+    aggregation: mean
+    weight_by_size: true
+  - metric: right_tool
+    aggregation: mean
+    weight_by_size: true
+  - metric: args_match
+    aggregation: mean
+    weight_by_size: true
+  - metric: no_call_correct
+    aggregation: mean
+    weight_by_size: true
+  - metric: answer_judge
+    aggregation: mean
+    weight_by_size: true
+metadata:
+  version: 1.0

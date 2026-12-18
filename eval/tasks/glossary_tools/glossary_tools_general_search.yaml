@@ -1,0 +1,5 @@
+include: _default_template_yaml
+task: glossary_tools_general_search
+task_alias: general_search
+process_docs_filter:
+  subset: general_search

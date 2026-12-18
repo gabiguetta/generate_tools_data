@@ -1,0 +1,5 @@
+include: _default_template_yaml
+task: glossary_tools_list_domain
+task_alias: list_domain
+process_docs_filter:
+  subset: list_domain

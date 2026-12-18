@@ -1,0 +1,37 @@
+{
+ "tasks": 60,
+ "turns": 74,
+ "call_turns": 74,
+ "no_call_turns": 0,
+ "called": 0.9459,
+ "text_call_not_parsed": 0.0,
+ "right_tool": 0.8378,
+ "args_valid": 0.9459,
+ "calls_match": 0.8243,
+ "exec_ok": 0.9189,
+ "no_call_ok": null,
+ "answered": 1.0,
+ "lang_ok": 1.0,
+ "judge_correct": 0.5,
+ "calls_per_call_turn": 1.149,
+ "expected_calls_per_call_turn": 1.176,
+ "task_success": 0.35,
+ "by_subset": {
+  "miss": {
+   "tasks": 37,
+   "task_success": 0.2703
+  },
+  "multi_turn": {
+   "tasks": 14,
+   "task_success": 0.4286
+  },
+  "parallel": {
+   "tasks": 9,
+   "task_success": 0.5556
+  }
+ },
+ "model": "gpt-6-luna",
+ "tasks_file": "runs/miss_tasks.jsonl",
+ "tool_mode": "cached",
+ "failed_tasks": 4
+}

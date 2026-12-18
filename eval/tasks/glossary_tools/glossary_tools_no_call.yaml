@@ -1,0 +1,5 @@
+include: _default_template_yaml
+task: glossary_tools_no_call
+task_alias: no_call
+process_docs_filter:
+  subset: no_call
